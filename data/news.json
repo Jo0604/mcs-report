@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "items": [
+   {
+    "p": "P",
+    "title": "第12回CLMV首脳会議がハノイで開催、連結性を最優先に",
+    "summary": "カンボジア・ラオス・ミャンマー・ベトナムの第12回CLMV首脳会議が11月28日にハノイで開かれ、共同声明を採択した。2027〜28年の協力の最優先課題を「連結性」とし、東西・南北経済回廊、ビエンチャン〜ハノイ高速道路やビエンチャン〜ブンアン鉄道、スマート国境ゲート、電子原産地証明の活用などを盛り込んだ。同日には第11回ACMECS首脳会議も開かれ、CLMV議長国はカンボジアに引き継がれた。",
+    "impact": "メコン地域を含むサプライチェーンや越境物流を組む日系企業は、今後策定されるCLMV行動計画（2027〜28年）で国境手続きや輸送路の整備がどう具体化されるかに注目したい。",
+    "src": {
+     "t": "VietnamPlus「Joint Statement of the 12th CLMV Summit」",
+     "url": "https://en.vietnamplus.vn/joint-statement-of-the-12th-clmv-summit-post356222.vnp",
+     "d": "2026-11-28"
+    }
+   },
+   {
+    "p": "P",
+    "title": "APEC 2027ベトナム年の初会合、12月7〜9日にザライ省で",
+    "summary": "ベトナムが議長を務めるAPEC 2027の最初の公式行事となる非公式高級実務者会合（ISOM）が、12月7〜9日にザライ省クイニョン坊で開かれる。21の加盟エコノミーの高級実務者などが参加し、優先課題に関するシンポジウムには350〜400人の参加が見込まれる。",
+    "impact": "2027年はAPEC関連会合が国内各地で続く見通しで、開催地周辺では交通規制や宿泊需要の増加が起きる可能性がある。出張や現地イベントの日程を組む際は開催情報を確認したい。",
+    "src": {
+     "t": "VietnamPlus「APEC Vietnam 2027 to open with ISOM this December」",
+     "url": "https://en.vietnamplus.vn/apec-vietnam-2027-to-open-with-isom-this-december-post356218.vnp",
+     "d": "2026-11-29"
+    }
+   },
+   {
+    "p": "E",
+    "title": "ダナン国際金融センター、初の会員11社に証書交付",
+    "summary": "ダナン市人民委員会は11月28日、ベトナム国際金融センター（ダナン）の会員証書交付式を開き、オランダ、シンガポール、香港、ベトナムの11の企業・組織が会員となった。登録資本金の合計は約8,800億ドン（約3,400万ドル）で、うち6社が空港・港湾・太陽光・蓄電池などの事業向けに総額100億ドル超の出資・融資の合意や約束を交わしたとされる（要確認）。",
+    "impact": "国際金融センターの制度は運用が始まったばかりで、会員資格や優遇の細則は今後も整備が続く可能性がある。金融・商品取引・貿易金融分野で関心のある日系企業は、ダナン市の発表や関連政令の動きを確認したい。",
+    "src": {
+     "t": "VietnamPlus「Vietnam IFC in Da Nang welcomes first members and products」",
+     "url": "https://en.vietnamplus.vn/vietnam-ifc-in-da-nang-welcomes-first-members-and-products-post356233.vnp",
+     "d": "2026-11-29"
+    }
+   },
+   {
+    "p": "S",
+    "title": "中部で豪雨、ダナン・クアンガイなどで洪水リスク警報",
+    "summary": "国家水文気象予報センターによると、11月28日にダナン市タムチャーで293.2mmなど複数の観測点で200mmを超える雨を観測した。28日夜〜30日朝にかけダナン、クアンガイ東部、ザライ東部、ダクラク東部で150〜300mm、所により400mm超の雨が予想され、クアンガイ東部・ザライ東部・ダクラク東部に洪水関連の災害リスクレベル3が出された。ハノイは29日は乾燥した天気だった。",
+    "impact": "中部・中南部に拠点や取引先がある企業は、物流の遅れや操業への影響の可能性に注意し、出張の際は道路・鉄道・航空の運行情報を確認したい。",
+    "src": {
+     "t": "VietnamNet「Vietnam weather forecast November 29: Torrential rain hits central region」",
+     "url": "https://vietnamnet.vn/en/vietnam-weather-forecast-november-29-torrential-rain-hits-central-region-2579991.html",
+     "d": "2026-11-29"
+    }
+   },
+   {
+    "p": "T",
+    "title": "奇瑞とジェレクシムコ、フンイエン省の自動車工場が開所",
+    "summary": "中国・奇瑞汽車とベトナムのジェレクシムコ・グループは11月29日、フンイエン省フンフー工業団地で自動車工場の開所式を行った。第1・2期の投資額は3億1,900万ドル、年産能力12万台で、第3期で総投資8億7,500万ドル、年20万台に拡大する計画（要確認）。同団地では半導体（2028年2月生産開始予定）とロボットの工場、研究開発センターの事業も始まった。",
+    "impact": "ハノイ近郊で中国系を含む完成車・部品の生産能力が拡大しており、国内自動車市場の競争や部品調達、工業団地の人材確保に影響が出る可能性がある。北部で自動車関連事業を行う日系企業は動向に注目したい。",
+    "src": {
+     "t": "VietnamPlus「Chery, Geleximco add Vietnam's auto manufacturing capacity with plant in Hung Yen」",
+     "url": "https://en.vietnamplus.vn/chery-geleximco-add-vietnams-auto-manufacturing-capacity-with-plant-in-hung-yen-post356246.vnp",
+     "d": "2026-11-29"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-11-27",
   "date": "2026-11-27",
   "items": [
