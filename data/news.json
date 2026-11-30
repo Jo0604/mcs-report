@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "items": [
+   {
+    "p": "P",
+    "title": "改正国家銀行法等の法律23号、12月1日施行",
+    "summary": "国家銀行法・マネーロンダリング防止法・信用機関法の一部を改正する法律第23/2026/QH16号が12月1日に施行された。報道によると、法律で認められる場合を除き、国内での価格表示・見積り・評価額・契約価格を外貨で示すことが禁じられ、暗号資産サービスがマネロン報告の対象に加わる。疑わしい取引の指標は15項目とされる。同日には国家銀行のリスクベースAML監督に関する通達第57/2026/TT-NHNN号も施行。",
+    "impact": "外貨建ての見積書や契約書式を使っている日系企業は、自社の価格表示・契約慣行が対象となるかを、施行細則や専門家への確認を通じて点検したい。金融機関との取引では本人確認や取引確認の手続きが増える可能性がある。",
+    "src": {
+     "t": "Tuoi Tre News「New regulations taking effect in Vietnam this December: What you need to know」",
+     "url": "https://news.tuoitre.vn/new-regulations-taking-effect-in-vietnam-this-december-what-you-need-to-know-10326112911560261.htm",
+     "d": "2026-11-29"
+    }
+   },
+   {
+    "p": "E",
+    "title": "国会、2027年のGDP成長率目標を10％以上に設定",
+    "summary": "国会議長が2027年社会経済開発計画に関する国会決議第47/2026/QH16号に署名した。GDP成長率10％以上、1人当たりGDP約6,100ドル、平均CPI上昇率4.5％前後、輸出額15％増、社会全体の投資額はGDP比36〜38％、デジタル経済はGDP比約23.5％を目標とする。",
+    "impact": "高成長目標に沿って公共投資や許認可の迅速化が続く可能性がある一方、インフレ目標は4.5％前後と高めで、賃金・調達コストの計画に織り込んでおきたい。",
+    "src": {
+     "t": "VietnamPlus「NA resolution sets target of at least 10% GDP growth for 2027」",
+     "url": "https://en.vietnamplus.vn/na-resolution-sets-target-of-at-least-10-gdp-growth-for-2027-post356269.vnp",
+     "d": "2026-11-30"
+    }
+   },
+   {
+    "p": "E",
+    "title": "11月前半の輸出額約300億ドル、前年同期比54.5％増",
+    "summary": "税関のデータによると、11月前半の輸出額は約300億ドルで前年同期比54.5％増（105億ドル増）。うちコンピューター・電子製品・部品が約130億ドルで167％超の増加と、伸びの中心となった。年初からの同品目の輸出は1,620億ドル超（76％増）で、輸出全体の約30.7％を占める（要確認）。",
+    "impact": "電子分野への輸出の集中が一段と進んでおり、関連のサプライヤーや物流では受注増が見込まれる一方、港湾・通関の混雑や部材の確保に注意が必要になる可能性がある。",
+    "src": {
+     "t": "VietnamPlus「Vietnam ranks among world's leading chip exporters」",
+     "url": "https://en.vietnamplus.vn/vietnam-ranks-among-worlds-leading-chip-exporters-post356272.vnp",
+     "d": "2026-11-30"
+    }
+   },
+   {
+    "p": "S",
+    "title": "集合住宅のEV充電場所に防火区画を義務化、12月15日施行",
+    "summary": "建設省の通達第31/2026/TT-BXD号が12月15日に施行される。報道によると、集合住宅のEV充電エリアは独立した防火区画とし、自動火災報知・消火設備と、24時間監視室につながる監視カメラの設置が求められる。既存の建物の所有者は施行から6か月以内にEVの駐車・充電・バッテリー交換エリアを点検し、基準を満たさない場合は改修が必要となる（要確認）。",
+    "impact": "アパートに住む駐在員は、管理会社による充電場所の移設や利用ルールの変更がありうるので、EV・電動バイクの充電可否を確認しておきたい。",
+    "src": {
+     "t": "Tuoi Tre News「New regulations taking effect in Vietnam this December: What you need to know」",
+     "url": "https://news.tuoitre.vn/new-regulations-taking-effect-in-vietnam-this-december-what-you-need-to-know-10326112911560261.htm",
+     "d": "2026-11-29"
+    }
+   },
+   {
+    "p": "T",
+    "title": "デジタル技術産業の行政罰則政令、12月22日施行",
+    "summary": "デジタル技術産業の行政違反に対する罰則を定めた政令第401/2026/NĐ-CP号が12月22日に施行される。報道によると、罰金の上限は組織2億ドン、個人1億ドン。主要デジタル技術、大規模AIデータセンター、大型半導体プロジェクトの優遇を得るための書類の不正は1億5,000万〜2億ドン、デジタル技術データベースへの情報提供・更新や接続を怠った場合は3,000万〜6,000万ドンとされる（要確認）。",
+    "impact": "デジタル技術・半導体分野で優遇措置を受けている、または申請予定の企業は、報告・データ提出の義務とその期限を社内で確認しておきたい。",
+    "src": {
+     "t": "Tuoi Tre News「New regulations taking effect in Vietnam this December: What you need to know」",
+     "url": "https://news.tuoitre.vn/new-regulations-taking-effect-in-vietnam-this-december-what-you-need-to-know-10326112911560261.htm",
+     "d": "2026-11-29"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-11-30",
   "date": "2026-11-30",
   "items": [
