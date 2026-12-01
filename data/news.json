@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "items": [
+   {
+    "p": "P",
+    "title": "炭素クレジット登録口座の発行権限を見直す政令396号、12月12日施行",
+    "summary": "政府は温室効果ガス排出削減とオゾン層保護に関する政令06/2022号を改正する政令第396/2026/NĐ-CP号を公布し、12月12日に施行される。排出枠を割り当てられた施設や複数省にまたがる森林炭素プロジェクトの参加者の口座は農業環境省が、省内で登録されたプロジェクト参加者の口座は省人民委員会委員長が発行し、書類受理から5営業日以内に発行または拒否理由を通知する。申請は窓口・郵送のほか国家公共サービスポータルやVNeIDでも可能。",
+    "impact": "排出枠の割り当て対象となり得る工場や、カーボンクレジット・オフセット事業を検討する日系企業は、自社の申請先（中央か省か）と必要書類を施行後の運用とあわせて確認したい。",
+    "src": {
+     "t": "VnEconomy「Quy định mới về cấp tài khoản hạn ngạch phát thải khí nhà kính và tín chỉ carbon」",
+     "url": "https://vneconomy.vn/quy-dinh-moi-ve-cap-tai-khoan-han-ngach-phat-thai-khi-nha-kinh-va-tin-chi-carbon.htm",
+     "d": "2026-10-28"
+    }
+   },
+   {
+    "p": "E",
+    "title": "11月の製造業PMIは52.1、17カ月連続で50超",
+    "summary": "S&Pグローバルが12月1日に発表したベトナム製造業PMIは52.1で、10月の52.3からわずかに低下したが、17カ月連続で好不況の分かれ目である50を上回った。新規受注は3カ月で最も速いペースで増えた一方、新規輸出受注は4カ月連続で減少し、雇用も4カ月連続で減った。投入価格は石油・燃料を中心に上昇が続いた。",
+    "impact": "国内需要は堅調だが輸出受注の弱さが続いており、輸出型の製造業は受注動向に注意したい。燃料由来のコスト上昇と販売価格の引き上げが続いており、調達・価格交渉で考慮しておきたい。",
+    "src": {
+     "t": "Báo Công Thương「PMI tháng 11 đạt 52,1 điểm, ngành sản xuất tiếp tục tăng trưởng」",
+     "url": "https://congthuong.vn/pmi-thang-11-dat-52-1-diem-nganh-san-xuat-tiep-tuc-tang-truong-483307.html",
+     "d": "2026-12-01"
+    }
+   },
+   {
+    "p": "E",
+    "title": "ホーチミン市、外国人が住宅を所有できる案件に4件を追加",
+    "summary": "ホーチミン市人民委員会は、外国の組織・個人が住宅を所有できる住宅案件リストの最新版（第17・18回承認分）を公表し、The 9 Stellars（ロンビン区、約16.5ha）、Gateway Thao Dien（アンカイン区）、The Nassim（同）、Riviera Point（タンミー区、約9ha）の4件を加えた。市財政局によると、同市のFDIは10月末までに191.3億ドルに達した。",
+    "impact": "駐在員や日本企業がホーチミン市で住宅購入を検討する際は、物件が市の公表リストに含まれているかを確認したい。所有の上限や条件は記事に記載がないため、購入前に専門家へ確認する必要がある。",
+    "src": {
+     "t": "VnEconomy「Four more housing projects in HCM City open to foreign buyers」",
+     "url": "https://en.vneconomy.vn/four-more-housing-projects-in-hcm-city-open-to-foreign-buyers.htm",
+     "d": "2026-12-01"
+    }
+   },
+   {
+    "p": "S",
+    "title": "ハノイで濃いスモッグ、AQI 251で世界2位の汚染",
+    "summary": "12月1日朝から昼にかけてハノイは濃いもやに覆われ、正午〜午後1時のリアルタイム値でAQIは251と「非常に不健康」の水準に達し、世界の主要都市で2番目に悪かった。ホアンキエム湖や西湖、環状3号線の高架道路などが見えにくくなった。",
+    "impact": "北部は年末にかけて大気汚染が悪化しやすく、駐在員や帯同家族は外出・屋外活動の調整やマスク・空気清浄機の用意を検討したい。社員の健康管理や現場作業の計画でもAQIの確認が必要。",
+    "src": {
+     "t": "Dtinews「Hanoi shrouded in smog, ranks second globally for pollution」",
+     "url": "https://dtinews.dantri.com.vn/vietnam-today/hanoi-shrouded-in-smog-ranks-second-globally-for-pollution-20261201144001698.htm",
+     "d": "2026-12-01"
+    }
+   },
+   {
+    "p": "T",
+    "title": "国際海底ケーブル「MViSTA」に設置許可、2029年運用開始予定",
+    "summary": "科学技術省は12月1日、スタビアングループ傘下のスタビアン・ハイテックに国際海底通信ケーブルMViSTAの設置許可を交付した。全長約2,500kmでシンガポール・ベトナム・タイ・マレーシアの5カ所に陸揚げし、設計容量は576Tbps、うち432Tbpsがベトナム向け。シンガポールのAsiaHub Oneと共同所有し、商業運用は2029年の予定。",
+    "impact": "ベトナムの国際通信は海底ケーブル障害の影響を受けやすく、新たな回線が加わればデータセンターやクラウド利用の安定性が高まる可能性がある。運用開始は2029年予定のため、当面は既存回線の冗長化策も維持したい。",
+    "src": {
+     "t": "VnEconomy「Vietnam grants licence for 2,500km MViSTA submarine cable project」",
+     "url": "https://en.vneconomy.vn/vietnam-grants-licence-for-2500km-mvista-submarine-cable-project.htm",
+     "d": "2026-12-01"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-01",
   "date": "2026-12-01",
   "items": [
