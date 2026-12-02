@@ -282,7 +282,7 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
         <use href="#i-flag" x="300" y="26" width="30" height="20"/><path d="M300 26 L300 60" stroke="var(--muted)" stroke-width="1.2"/>
       </svg></div>
       <div class="grid" style="margin-top:22px" id="homeCards"></div>
-      <section class="block"><div class="bhead"><h2 class="sec">今日の更新</h2></div><div id="homeToday"></div></section>
+      <section class="block"><div class="bhead"><h2 class="sec">最新の更新<span class="daily" id="lastUpd"></span></h2></div><div id="homeToday"></div></section>
       <section class="block"><div class="bhead"><h2 class="sec">最新号</h2></div><div id="homeLatest"></div></section>
       <section class="block"><div class="bhead"><h2 class="sec">編集長について</h2></div>
         <div class="card editor-card" style="margin-top:12px"><div class="editor-mark" aria-hidden="true">編</div>
@@ -330,8 +330,8 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
       <div class="eyebrow"><svg class="non" aria-hidden="true"><use href="#i-non"/></svg>NUMBERS × CRITICAL VIEW</div>
       <h1>数字で読むベトナム　――　「高成長＝先進国化」ではない</h1>
       <p class="sub">ベトナム、日本、東南アジア主要国、世界を同じ物差しで並べました。<span class="badge b-fact">事実</span> はデータ、<span class="badge b-op">編集部の見方</span> は私たちの解釈です。両者を分けて読んでください。</p>
-      <section class="block"><div class="bhead"><h2 class="sec">今日の数字で深掘り<span class="daily">毎日更新</span></h2><span class="src">ニュースの数字を、世界・日本・ASEANと比べて読み解く</span></div>
-        <p class="lead" style="font-size:13.5px;color:var(--muted)">AIが公開データと報道をもとに毎日1本作成しています（<span class="ai">AI分析</span>）。数字は出典を確認できるものだけを使い、1つの情報源でしか確認できない数字には「要確認」と付けています。</p>
+      <section class="block"><div class="bhead"><h2 class="sec">数字で深掘り<span class="daily">月・水・金更新</span></h2><span class="src">ニュースの数字を、世界・日本・ASEANと比べて読み解く</span></div>
+        <p class="lead" style="font-size:13.5px;color:var(--muted)">AIが公開データと報道をもとに週3回（月・水・金）1本ずつ作成しています（<span class="ai">AI分析</span>）。数字は出典を確認できるものだけを使い、1つの情報源でしか確認できない数字には「要確認」と付けています。</p>
         <div id="digs"></div></section>
       <section class="block" style="margin-top:44px"><div class="bhead"><h2 class="sec">定点観測：成長・所得・高齢化</h2><span class="src">四半期ごとに更新</span></div></section>
       <div id="numbers"></div>
@@ -340,8 +340,8 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
     <!-- デイリーニュース -->
     <section class="page" id="p-news" hidden>
       <div class="eyebrow"><svg class="non" aria-hidden="true"><use href="#i-non"/></svg>DAILY NEWS</div>
-      <h1>デイリーニュース<span class="daily">毎日更新</span></h1>
-      <p class="sub">ベトナムの政治・制度（P）、経済（E）、社会（S）、技術（T）の動きを毎朝まとめます。各ニュースに「日本企業・駐在員にとっての意味」を添えています。<span class="ai">AI作成</span></p>
+      <h1>デイリーニュース<span class="daily">平日毎朝更新</span></h1>
+      <p class="sub">ベトナムの政治・制度（P）、経済（E）、社会（S）、技術（T）の動きを平日の毎朝まとめます。各ニュースに「日本企業・駐在員にとっての意味」を添えています。<span class="ai">AI作成</span></p>
       <div class="cats" id="pestCats" role="group" aria-label="分野で絞り込む"></div>
       <div id="news"></div>
     </section>
@@ -560,7 +560,7 @@ function show(){
   const page = PAGES.some(p=>p[0]===k)?k:"home";
   PAGES.forEach(([p])=>{ $("#p-"+p).hidden = p!==page; });
   document.querySelectorAll("#tabs a").forEach(a=>a.setAttribute("aria-current", a.dataset.k===page?"page":"false"));
-  if(page==="numbers" && !charted.n){ charted.n=1; drawNumbers(); renderDigs(); }
+  if(page==="numbers" && !charted.n){ charted.n=1; try{ drawNumbers(); }catch(e){ console.error(e); } renderDigs(); }
   if(page==="report") renderIssue(sub);
   if(page==="contact" && h.includes("reg")) preset("会員登録（無料）");
 }
@@ -572,14 +572,15 @@ $("#homeCards").innerHTML = [
   ["street","STREET NEWS","ベトナム三面記事","事件・取り締まり、芸能、流行、旅行。気になる話題を週2回。","新着"],
   ["basics","BASICS","ベトナム基本情報","人口・GDP・所得区分・2025年の省再編まで。"],
   ["map","MAP","地図で見る34省・市","カーソルを合わせると各地の概要とリンク。"],
-  ["numbers","NUMBERS","数字で読むベトナム","毎日のニュースを数字で深掘り。日本・ASEAN・世界と比較。","人気"],
-  ["news","DAILY NEWS","デイリーニュース","政治・経済・社会・技術の動きを毎朝。日本企業への意味つき。"],
+  ["numbers","NUMBERS","数字で読むベトナム","ニュースの数字を週3回深掘り。日本・ASEAN・世界と比較。","人気"],
+  ["news","DAILY NEWS","デイリーニュース","政治・経済・社会・技術の動きを平日毎朝。日本企業への意味つき。"],
   ["explore","FIELD NOTES","現地探訪","ハノイの街の変化を、現地から。"],
   ["community","COMMUNITY","駐在員の投稿","お店・サークル・仕事・生活。人気の投稿者にはメダル。"],
   ["report","REPORT ●会員","月次マーケットレポート","要点は公開、本文は会員向け。"],
   ["contact","CONTACT","視察・進出・物件のご相談","フォームから。担当者がメールでご連絡します。"]
 ].filter(c=>SITE.features[c[0]]!==false).map(([k,e,t,d,hot])=>`<a class="card navcard" href="#${k}">${hot?`<span class="hot">${hot}</span>`:""}<div class="k">${e}</div><b>${t}</b><p>${d}</p></a>`).join("");
 function renderHomeToday(){
+  { const ds=[DIGS[0]&&DIGS[0].date, NEWS[0]&&NEWS[0].date, STREET[0]&&STREET[0].date].filter(Boolean).sort(); const lu=$("#lastUpd"); if(lu) lu.textContent = ds.length?("最終更新 "+ds[ds.length-1]):""; }
   const d=DIGS[0], n=SITE.features.news===false?null:NEWS[0], st=SITE.features.street===false?null:STREET[0]; const el=$("#homeToday"); if(!d&&!n&&!st){ el.innerHTML=`<p class="src">毎日の更新は近日開始します。</p>`; return; }
   el.innerHTML = `<div class="today">${st?`<a class="card navcard" href="#street"><span class="hot">新着</span><div class="k">STREET NEWS　${esc(st.date)}</div><b>${esc(st.items[0].title)}</b><p>${st.items.slice(1,4).map(i=>`<span class="st-cat" style="font-size:10px;padding:1px 6px;margin-right:4px">${esc(i.cat)}</span>${esc(i.title)}`).join("<br>")}</p></a>`:""}${d?`<a class="card navcard" href="#numbers"><div class="k">DEEP DIVE　${esc(d.date)}</div><b>${esc(d.title)}</b><p><span style="font-family:var(--f-display);font-size:20px;color:var(--navy)">${esc(d.hook.value)}</span>　${esc(d.hook.label)}</p></a>`:""}
     ${n?`<a class="card navcard" href="#news"><div class="k">DAILY NEWS　${esc(n.date)}</div><b>今日のデイリーニュース（${n.items.length}本）</b><p>${n.items.slice(0,3).map(i=>`<span class="pl ${esc(i.p)}" style="display:inline-grid;width:18px;height:18px;font-size:10px;margin-right:4px;vertical-align:-3px">${esc(i.p)}</span>${esc(i.title)}`).join("<br>")}</p></a>`:""}</div>`;
@@ -775,7 +776,7 @@ let pestSel="all", newsShow=14;
 function renderNews(){
   $("#pestCats").innerHTML=[["all","すべて"],...Object.entries(PEST)].map(([k,l])=>`<button class="chip" type="button" aria-pressed="${k===pestSel}" data-p="${k}">${k==="all"?"":`<span class="pl ${k}" style="display:inline-grid;width:16px;height:16px;font-size:9.5px;margin-right:5px;vertical-align:-3px">${k}</span>`}${l}</button>`).join("");
   const el=$("#news");
-  if(!NEWS.length){ el.innerHTML=`<div class="notice" style="margin-top:14px">第1回を準備中です。毎朝7時ごろに更新します。</div>`; return; }
+  if(!NEWS.length){ el.innerHTML=`<div class="notice" style="margin-top:14px">第1回を準備中です。平日の毎朝7時ごろに更新します。</div>`; return; }
   el.innerHTML = NEWS.slice(0,newsShow).map(n=>{ const items=n.items.filter(i=>pestSel==="all"||i.p===pestSel); if(!items.length) return "";
     return `<article class="card pest-day"><div class="bhead" style="border:none;padding:0"><h3>${esc(n.date)}</h3><button class="btn" type="button" data-ncopy2="${esc(n.id)}">この日をコピー</button></div>
       ${items.map(i=>`<div class="pi"><span class="pl ${esc(i.p)}" title="${esc(PEST[i.p]||"")}">${esc(i.p)}</span><div><b>${esc(i.title)}</b><p>${esc(i.summary)}</p>${i.impact?`<div class="imp">日本企業・駐在員への意味：${esc(i.impact)}</div>`:""}
