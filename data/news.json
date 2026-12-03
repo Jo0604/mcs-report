@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "items": [
+   {
+    "p": "P",
+    "title": "財務省、税未納による出国一時停止に保証の仕組みを検討",
+    "summary": "財務省は、税の未納を理由に出国の一時停止措置を受けた人が、保証によって納税義務を担保したうえで出国できる仕組みを公安省と検討する方針を示した。出国一時停止の情報を電子ID「VNeID」アプリに表示する案も、データ共有の規定に沿って検討するとしている。具体的な制度案や時期は示されていない。",
+    "impact": "外国人に適用されるかは記事では明らかでない。駐在員や会社代表者の出張・帰任に影響しうるため、個人・法人の納税状況を定期的に確認し、制度案の公表に注目したい。",
+    "src": {
+     "t": "VnEconomy「Proposal for guarantee mechanism to allow departure despite tax debts」",
+     "url": "https://en.vneconomy.vn/proposal-for-guarantee-mechanism-to-allow-departure-despite-tax-debts.htm",
+     "d": "2026-12-03"
+    }
+   },
+   {
+    "p": "E",
+    "title": "1〜11月の登録FDIは581.1億ドル、前年同期比72.5%増",
+    "summary": "統計局によると、1〜11月の外国直接投資（FDI）登録額は581.1億ドルで前年同期比72.5%増、実行額は268億ドルで13.6%増と同期間で過去5年の最高だった。新規登録額はシンガポールが96.9億ドルで首位、韓国、ルクセンブルクが続き、日本は17.4億ドルだった。",
+    "impact": "新規登録で日本の存在感は相対的に小さく、工業団地や人材をめぐる外資間の競争が強まる可能性がある。用地・人材確保の計画は早めに進めたい。",
+    "src": {
+     "t": "VnEconomy「Vietnam's registered FDI reaches $58.11 billion in 11 months」",
+     "url": "https://en.vneconomy.vn/vietnams-registered-fdi-reaches-5811-billion-in-11-months.htm",
+     "d": "2026-12-03"
+    }
+   },
+   {
+    "p": "E",
+    "title": "VSIP設立30周年、次段階「VSIP 2.0」を打ち出し",
+    "summary": "ベトナム・シンガポール工業団地（VSIP）の設立30周年式典が12月3日にホーチミン市で開かれ、両国首相が出席した。ベトナム首相によるとVSIPは19省市で31案件、入居企業1,000社超、投資総額320億ドル、雇用約100万人。次段階の「VSIP 2.0」ではスマートインフラやデータ接続を重視し、先端製造センターを設けるとした。",
+    "impact": "高付加価値型の工業団地の整備が進む可能性があり、新規進出や拠点拡張を検討する企業は、団地ごとのインフラ・サービス水準と賃料を比較しておきたい。",
+    "src": {
+     "t": "VietnamPlus「VSIP a vivid testament to strong Vietnam-Singapore ties: PM Le Minh Hung」",
+     "url": "https://en.vietnamplus.vn/vsip-a-vivid-testament-to-strong-vietnam-singapore-ties-pm-le-minh-hung-post356514.vnp",
+     "d": "2026-12-03"
+    }
+   },
+   {
+    "p": "S",
+    "title": "保健省、エムポックス（サル痘）への注意を呼びかけ",
+    "summary": "保健省疾病予防局は、2026年初めから国内でエムポックスの確定・疑い例が散発的に確認されているとして、予防策を呼びかけた。ハノイでは11月20〜27日に3人の感染が確認された。発疹のある人との直接接触や身の回り品の共有を避け、手洗いを徹底し、異常な発疹があれば医療機関を受診するよう求めている。",
+    "impact": "社内での注意喚起と、症状がある場合の受診・出社ルールを確認しておくとよい。帯同家族にも予防策を共有したい。",
+    "src": {
+     "t": "Tuoi Tre News「Vietnam's health authorities urge public to guard against mpox after recent cases reported」",
+     "url": "https://news.tuoitre.vn/vietnams-health-authorities-urge-public-to-guard-against-mpox-after-recent-cases-reported-10326120221595114.htm",
+     "d": "2026-12-02"
+    }
+   },
+   {
+    "p": "T",
+    "title": "改定電力計画案、2030年の太陽光を最大82GWと試算",
+    "summary": "商工省傘下のエネルギー研究所は、2021〜2030年国家電力開発計画の改定案（第4稿）で、太陽光発電の累積設備容量を2030年に62〜82GW、2035年に138〜172GWとする試算を示した。2030年の蓄電設備は13.3〜25.1GWとし、2026〜2050年の太陽光への投資額を約1,420億ドルと見積もった。",
+    "impact": "案の段階であり、最終決定の内容に注目したい。屋根置き太陽光や蓄電、再エネ調達を検討する製造業にとって事業機会や調達環境が変わる可能性がある。",
+    "src": {
+     "t": "VnEconomy「Proposal calls for expanding solar power capacity to up to 82 GW by 2030」",
+     "url": "https://en.vneconomy.vn/proposal-calls-for-expanding-solar-power-capacity-to-up-to-82-gw-by-2030.htm",
+     "d": "2026-12-03"
+    }
+   },
+   {
+    "p": "T",
+    "title": "航空3社、ロンタイン国際空港の商業運用開始の延期を提言",
+    "summary": "ベトナム航空、ベトジェット、ベトラベル航空の3社は、ロンタイン国際空港第1期の商業運用開始を延期するよう共同で提言した。ホーチミン市などとの交通アクセスが未完成であること、周辺サービスや運用訓練・システム試験が整っていないことを理由に挙げている。",
+    "impact": "ホーチミン市発着便の空港切り替え時期が変わる可能性があり、出張や物流の計画では航空会社・当局の正式発表を確認したい。",
+    "src": {
+     "t": "VnEconomy「Airlines recommend delaying Long Thanh airport's opening」",
+     "url": "https://en.vneconomy.vn/airlines-recommend-delaying-long-thanh-airports-opening.htm",
+     "d": "2026-12-03"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-03",
   "date": "2026-12-03",
   "items": [
