@@ -1,5 +1,406 @@
 [
  {
+  "id": "2026-11",
+  "code": "VOL.03 — 2026.11",
+  "label": "2026年11月号",
+  "published": "2026年12月3日",
+  "period": "2026年11月の動き（ベトナム統計局（NSO）の11月統計は12月3日発表予定のため、本号では10月分（11月3日発表）を使用しています）",
+  "title": "不動産3法が可決、外国人の所有はマンション1棟30%以内に。金利はベトナムが低下・日米は利上げ観測、米国はベトナムに最大35%の追加関税案",
+  "notice": "本資料は情報提供を目的としたもので、投資判断はご自身の責任で行ってください。",
+  "points": [
+   "不動産3法が可決：11月21日、国会が住宅法・土地法・不動産事業法の改正を可決（施行は2027年7月1日）。マンション住戸の「宿泊用賃貸」が明文で認められ、外国人の所有は1棟30%以内のマンションに限定されました。",
+   "金利の方向が日米越で分かれる：ベトナムは中央銀行の指導で預金・貸出金利が低下。米国（12月9日）・日本（12月17-18日）は利上げがほぼ織り込まれています。",
+   "米国の追加関税案：米通商代表部（USTR）が11月25日、ベトナムに最大35%（相互貿易協定が成立すれば20%）の追加関税案を公表。ASEAN内で最も高い水準です（意見提出期限は2027年1月5日）。"
+  ],
+  "sections": [
+   {
+    "h": "マクロ環境：ベトナム",
+    "lead": "1つの情報源でしか確認できない数字には「要確認」と付けています。",
+    "table": {
+     "head": [
+      "指標",
+      "最新値",
+      "前年比など",
+      "出典・発表日"
+     ],
+     "rows": [
+      [
+       "消費者物価（10月）",
+       "前年比 +5.09%",
+       "1–10月平均 +4.57%、コア +4.24%",
+       "NSO 2026-11-03"
+      ],
+      [
+       "鉱工業生産（10月）",
+       "前年比 +15.0%",
+       "1–10月 +12.4%",
+       "NSO 2026-11-03"
+      ],
+      [
+       "外国直接投資・登録（1–10月）",
+       "548.5億USD",
+       "前年比 +74.0%（2009年以来の高水準）",
+       "NSO 2026-11-03、VnEconomy 2026-11-03"
+      ],
+      [
+       "外国直接投資・実行（1–10月）",
+       "240.8億USD",
+       "前年比 +13.1%",
+       "NSO 2026-11-03"
+      ],
+      [
+       "うち日本（新規登録・1–10月）",
+       "15.8億USD（国別6位）",
+       "シェア5.1%",
+       "VnEconomy 2026-11-03"
+      ],
+      [
+       "預金金利",
+       "46行すべてが6か月以上の預金金利を0.5pt以上引下げ",
+       "新規貸出金利は平均0.2〜0.5pt低下",
+       "国家銀行（Thị trường Tài chính Tiền tệ 2026-11-20、Diễn đàn Doanh nghiệp 2026-11-29）"
+      ],
+      [
+       "USD/VND 中心レート",
+       "25,682（11/30）",
+       "10月末比 +0.18%（ドン安）。11月中旬に過去最高圏",
+       "国家銀行（VOV 2026-11-30）"
+      ],
+      [
+       "円/ドン（計算値）",
+       "約160.9ドン/円",
+       "10月末比 ▲1.06%（円安）",
+       "中心レート÷ドル円で算出"
+      ],
+      [
+       "国際観光客（全国・1–10月）",
+       "1,950万人",
+       "前年比 +13.8%",
+       "NSO 2026-11-03"
+      ],
+      [
+       "国際観光客（ハノイ・1–10月）",
+       "757万人",
+       "前年比 +21.4%",
+       "ハノイ市文化スポーツ観光局（VietnamPlus 2026-11）"
+      ],
+      [
+       "日本からの来訪者（全国・10月）",
+       "8.3万人",
+       "前年比 +36.5%（要確認）",
+       "ベトナム観光総局（2026-11上旬）"
+      ]
+     ],
+     "num": [],
+     "src": 3
+    }
+   },
+   {
+    "h": "マクロ環境：日本",
+    "table": {
+     "head": [
+      "指標",
+      "最新値",
+      "変化",
+      "出典・発表日"
+     ],
+     "rows": [
+      [
+       "日銀 政策金利",
+       "1.25%",
+       "12月会合での利上げ確率 約86%（金利スワップ）",
+       "OANDA 2026-12-01"
+      ],
+      [
+       "ドル円",
+       "159.62円（11/30終値）",
+       "10月末比 +1.25%（円安）。11月中旬に一時160円台",
+       "OANDA 2026-12-01"
+      ],
+      [
+       "日越関係",
+       "トー・ラム書記長が訪日（11/8-11）。共同ビジョン声明、協力文書11本（AI・半導体・人材）",
+       "書記長の訪日は11年ぶり",
+       "首相官邸 2026-11-09"
+      ],
+      [
+       "日本の対越投資",
+       "累計約812億USD（国別3位）。1–9月の登録額は前年比 +4.7%（全体は +76.4%）",
+       "—",
+       "VietnamPlus 2026-11（外国投資庁、要確認）"
+      ]
+     ],
+     "num": [],
+     "src": 3
+    }
+   },
+   {
+    "h": "マクロ環境：グローバル・ASEAN",
+    "table": {
+     "head": [
+      "指標",
+      "最新値",
+      "出典・発表日"
+     ],
+     "rows": [
+      [
+       "米FRB 政策金利",
+       "3.75–4.00%。12/9の0.25pt利上げ確率 99.2%（11/27時点）",
+       "CME FedWatch（ChartingLens 2026-11-29）"
+      ],
+      [
+       "米インフレ",
+       "コアPCE 3.3%（10月）",
+       "ChartingLens 2026-11-29、Forbes 2026-11-30"
+      ],
+      [
+       "米国の追加関税案（301条）",
+       "ベトナム最大35%（合意なら20%）、タイ・マレーシア・インドネシア等18%、日本・韓国・EU 15%。2,121品目は除外案",
+       "USTR 2026-11-25（Baker McKenzie）、越商工省 2026-11-26"
+      ]
+     ],
+     "num": [],
+     "src": 2
+    }
+   },
+   {
+    "h": "日本・ベトナムへの影響経路（当社の見方）",
+    "bullets": [
+     "ベトナムの金利低下は、住宅ローン負担を下げ、低迷している分譲マンションの取引を下支えする方向です（ただし年末の資金需要で大幅低下は難しいとの見方もあります）。",
+     "円安（160円前後）は、円建て予算の駐在員・出張者にとってドン建て費用を割高にします。日銀が12月に利上げしても、米国も利上げするため、円高幅は限定的との見方が多い状況です。",
+     "米国の追加関税案は、対米輸出型の製造業にとってベトナムの優位を縮める可能性があります。一方、外国直接投資の登録額は10月時点で過去最高ペースが続いています。最終決定は2027年1月の公聴会以降です。"
+    ]
+   },
+   {
+    "h": "ハノイ不動産：サービスアパート",
+    "table": {
+     "head": [
+      "項目",
+      "最新値",
+      "出典・発表日"
+     ],
+     "rows": [
+      [
+       "稼働率（Q3）",
+       "Savills：80%超／Avison Young：グレードA 約70%・B 約65%",
+       "Người Quan Sát 2026-10-16、Tinnhanhchungkhoan 2026-10-17"
+      ],
+      [
+       "賃料（Q3）",
+       "グレードA 約35USD/㎡/月、B 約25USD/㎡/月（横ばい）",
+       "Tinnhanhchungkhoan 2026-10-17（Avison Young）"
+      ],
+      [
+       "新規供給",
+       "La Résidence Tây Hồ（221室、10月下旬開業予定）、Fraser Residence Hinode City（401室、2026年第4四半期開業予定）",
+       "同上、Frasers Hospitality"
+      ]
+     ],
+     "num": [],
+     "src": 2
+    },
+    "bullets": [
+     "第4四半期の調査会社レポートは2027年1月中旬の公表見込みのため、第3四半期が最新です。",
+     "第4四半期に高級サービスアパートが約620室（221＋401）加わる見込みで、Tây Hồ・Hinode City周辺では入居者獲得の競争が強まる可能性があります。"
+    ]
+   },
+   {
+    "h": "ハノイ不動産：分譲マンション",
+    "table": {
+     "head": [
+      "項目",
+      "最新値",
+      "出典・発表日"
+     ],
+     "rows": [
+      [
+       "販売（Q3、CBRE）",
+       "約3,900戸（前年比 ▲66%）",
+       "CafeF 2026-10-31"
+      ],
+      [
+       "一次価格（Q3、CBRE）",
+       "約8,600万VND/㎡（前年比 ▲6%）",
+       "CafeF 2026-10-31"
+      ],
+      [
+       "掲載価格（11月、Nhà Tốt）",
+       "平均 約7,419万VND/㎡（前月比 ▲3.2%、前年比 +7%）。売り希望価格ベース（要確認）",
+       "Nhà Tốt 2026-11-28更新"
+      ]
+     ],
+     "num": [],
+     "src": 2
+    }
+   },
+   {
+    "h": "法制度（11月21日に可決、施行は2027年7月1日）",
+    "table": {
+     "head": [
+      "法律",
+      "主なポイント",
+      "出典"
+     ],
+     "rows": [
+      [
+       "改正住宅法（13章129条）",
+       "マンションの「住居用賃貸」に加え「宿泊用賃貸」を明文で容認。「短期」の文言を外し、1泊〜数か月まで幅広く対象。外国人（入国許可を受けた個人・在越外国組織）はマンションを所有可、1棟30%以内。戸建ては不可。細則（政令）は未公表",
+       "Tuổi Trẻ 2026-11-22、Báo Xây dựng 2026-11-21"
+      ],
+      [
+       "改正不動産事業法（10章63条）",
+       "予約金は販売価格の5%以内、開発事業者の自己資本20%以上（20ha未満）など、買い手保護を強化",
+       "VietnamPlus 2026-11-21"
+      ],
+      [
+       "改正土地法（13章112条）",
+       "地価表方式への一本化、優先案件の土地収用手続きの迅速化",
+       "CafeF 2026-11-21"
+      ],
+      [
+       "外国人の在留届出（通達87/2026）",
+       "外国人が宿泊した場合は到着後すぐに電子届出（施行中）",
+       "CafeF 2026-10-24"
+      ]
+     ],
+     "num": [],
+     "src": 2
+    }
+   },
+   {
+    "h": "日本企業・投資家への示唆（当社の見方）",
+    "bullets": [
+     "購入を検討する投資家：外国人が所有できるのはマンションの区分所有（1棟30%以内）に限られます。物件ごとに外国人枠の残りを確認することが前提になります。",
+     "賃貸運用：2027年7月以降、マンション住戸の宿泊用賃貸（短期〜中期）が法的に明確になります。ただし管理費の上乗せ・管理規約・届出などの細則は未公表で、政令の内容次第で収益性が変わります。",
+     "進出企業の住宅手当：円安とドン安が同時に進み、円建ての予算はほぼ横ばいです。高級サービスアパートの新規供給が増える時期で、契約更新時は条件の見直し交渉の余地があります。",
+     "製造業の立地判断：米国の関税案（最大35%、合意なら20%）の行方は2027年1月以降に固まります。ベトナム投資の判断は、ASEAN各国（18%案）との比較と、相互貿易協定の交渉状況を合わせて見る必要があります。",
+     "反対の見方：関税が20%で合意し、日越首脳合意の効果で日系投資がむしろ増えるシナリオもあります。また、政令が厳しい内容になれば、宿泊用賃貸の解禁効果は小さくなります。"
+    ]
+   }
+  ],
+  "field": [
+   {
+    "date": "（取材日）",
+    "place": "（場所：例 Kim Mã通り）",
+    "title": "（現地で見たこと・聞いたことの見出し）",
+    "body": "編集長が現地で確認した事実を書く欄です。物件の見学、管理会社やオーナーへの聞き取り、視察アテンドで見えた変化など、公開データには出てこない一次情報を載せます。"
+   }
+  ],
+  "editor": {
+   "paras": [
+    "（編集長の意見を書く欄です。統計や報道を、ハノイで実際に事業をしている立場からどう読むか、楽観的な見方に対する反論や、日本の本社が見落としがちなリスクを率直に書きます。）"
+   ],
+   "by": "編集長（ハノイ在住）"
+  },
+  "sources": [
+   {
+    "t": "Report socio-economic performance in October and 10 months of 2026（NSO）",
+    "url": "https://www.nso.gov.vn/en/data-and-statistics/2026/11/report-socio-economic-performance-in-october-and-10-months-of-2026/",
+    "d": "2026-11-03"
+   },
+   {
+    "t": "Vietnam's FDI attraction hits $54.85 billion in 10M（VnEconomy）",
+    "url": "https://en.vneconomy.vn/vietnams-fdi-attraction-hits-5485-billion-in-10m.htm",
+    "d": "2026-11-03"
+   },
+   {
+    "t": "Japanese investors eye new opportunities in Vietnam（VietnamPlus）",
+    "url": "https://en.vietnamplus.vn/japanese-investors-eye-new-opportunities-in-vietnam-post355138.vnp",
+    "d": "2026-11"
+   },
+   {
+    "t": "Tỷ giá USD hôm nay 30/11（VOV）",
+    "url": "http://vov.vn/thi-truong/ty-gia-usd-hom-nay-3011-ty-gia-trung-tam-on-dinh-o-muc-25682-dongusd-post1354222.vov",
+    "d": "2026-11-30"
+   },
+   {
+    "t": "Hệ thống ngân hàng tiếp tục giảm lãi suất huy động（Thị trường Tài chính Tiền tệ）",
+    "url": "https://thitruongtaichinhtiente.vn/he-thong-ngan-hang-tiep-tuc-giam-lai-suat-huy-dong-tao-du-dia-giam-lai-vay-87194.html",
+    "d": "2026-11-20"
+   },
+   {
+    "t": "NHNN bơm ròng gần 100 nghìn tỷ（Diễn đàn Doanh nghiệp）",
+    "url": "https://diendandoanhnghiep.vn/nhnn-bom-rong-gan-100-nghin-ty-lai-suat-bat-dau-giam-ro-10188189.html",
+    "d": "2026-11-29"
+   },
+   {
+    "t": "Hà Nội nâng sức hấp dẫn điểm đến（VietnamPlus）",
+    "url": "https://www.vietnamplus.vn/ha-noi-nang-suc-hap-dan-diem-den-kich-cau-du-lich-cuoi-nam-post1146608.vnp",
+    "d": "2026-11"
+   },
+   {
+    "t": "ドル円見通し（2026年12月1日）（OANDA）",
+    "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261201/",
+    "d": "2026-12-01"
+   },
+   {
+    "t": "日越共同ビジョン声明（首相官邸）",
+    "url": "https://japan.kantei.go.jp/105/actions/202611/09vietnam2.html",
+    "d": "2026-11-09"
+   },
+   {
+    "t": "Fed Rate Hikes in December 2026 and January 2027（ChartingLens）",
+    "url": "https://chartinglens.com/blog/fed-rate-hike-december-2026",
+    "d": "2026-11-29"
+   },
+   {
+    "t": "Fed Rate Hike Expected December 9（Forbes）",
+    "url": "https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/",
+    "d": "2026-11-30"
+   },
+   {
+    "t": "USTR Proposes Section 301 Tariffs on 14 Economies（Baker McKenzie）",
+    "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
+    "d": "2026-11-25"
+   },
+   {
+    "t": "越商工省：米国の追加関税案について（vietnam.vn）",
+    "url": "https://www.vietnam.vn/en/bo-cong-thuong-thong-tin-ve-muc-thue-bo-sung-my-de-xuat-ap-voi-hang-viet-nam",
+    "d": "2026-11-26"
+   },
+   {
+    "t": "Luật Nhà ở sửa đổi chính thức cho phép sử dụng căn hộ chung cư để cho thuê lưu trú（Tuổi Trẻ）",
+    "url": "https://tuoitre.vn/luat-nha-o-sua-doi-chinh-thuc-cho-phep-su-dung-can-ho-chung-cu-de-cho-thue-luu-tru-100261122102130507.htm",
+    "d": "2026-11-22"
+   },
+   {
+    "t": "Quốc hội chính thức thông qua Luật Nhà ở (sửa đổi)（Báo Xây dựng）",
+    "url": "https://baoxaydung.vn/quoc-hoi-chinh-thuc-thong-qua-luat-nha-o-sua-doi-192261121093136781.htm",
+    "d": "2026-11-21"
+   },
+   {
+    "t": "Luật Kinh doanh bất động sản (sửa đổi)（VietnamPlus）",
+    "url": "https://www.vietnamplus.vn/luat-kinh-doanh-bat-dong-san-sua-doi-siet-chat-tinh-minh-bach-va-trach-nhiem-post1149788.vnp",
+    "d": "2026-11-21"
+   },
+   {
+    "t": "Luật Đất đai (sửa đổi) được Quốc hội thông qua（CafeF）",
+    "url": "https://cafef.vn/luat-dat-dai-sua-doi-duoc-quoc-hoi-thong-qua-voi-loat-diem-moi-ve-cap-so-do-bang-gia-dat-va-cong-chung-188261121124905089.chn",
+    "d": "2026-11-21"
+   },
+   {
+    "t": "Căn hộ dịch vụ Hà Nội được bổ sung nguồn cung mới（Tinnhanhchungkhoan）",
+    "url": "https://www.tinnhanhchungkhoan.vn/can-ho-dich-vu-ha-noi-duoc-bo-sung-nguon-cung-moi-post399632.html",
+    "d": "2026-10-17"
+   },
+   {
+    "t": "Fraser Residence Hanoi – Accommodation（Frasers Hospitality）",
+    "url": "https://www.frasershospitality.com/en/vietnam/hanoi/fraser-residence-hanoi/accommodation/",
+    "d": "随時更新"
+   },
+   {
+    "t": "Chung cư giảm giá, người mua vẫn dè dặt（CafeF）",
+    "url": "https://cafef.vn/chung-cu-giam-gia-nguoi-mua-van-de-dat-188261031202149232.chn",
+    "d": "2026-10-31"
+   },
+   {
+    "t": "Bán chung cư Hà Nội T11/2026（Nhà Tốt）",
+    "url": "https://www.nhatot.com/mua-ban-can-ho-chung-cu-ha-noi",
+    "d": "2026-11-28更新"
+   }
+  ]
+ },
+ {
   "id": "2026-10",
   "code": "VOL.02 — 2026.10",
   "label": "2026年10月号",
