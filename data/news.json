@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "items": [
+   {
+    "p": "P",
+    "title": "EC販売者・ライブ配信者に電子ID認証を義務化する計画を承認",
+    "summary": "政府は首相決定2368/QĐ-TTgで、2027〜2030年のデジタルプラットフォーム上の偽造品対策・消費者保護計画を承認した。2027〜2028年にオンライン販売者、ライブコマース配信者、アフィリエイターの100％に電子ID認証を求めるほか、商取引を扱うEC仲介プラットフォームやSNSには当局とのデータ共有・連携の仕組みづくりを求める。",
+    "impact": "ベトナムでEC販売や販売代理店・インフルエンサーとの協業を行う企業は、取引先の本人確認や商品の真正性・トレーサビリティ情報の整備が求められる可能性がある。各省の分野別ロードマップと詳細な実施時期の公表に注目したい。",
+    "src": {
+     "t": "VnEconomy「Vietnam to require electronic ID verification for all online sellers」",
+     "url": "https://en.vneconomy.vn/vietnam-to-require-electronic-id-verification-for-all-online-sellers.htm",
+     "d": "2026-12-04"
+    }
+   },
+   {
+    "p": "E",
+    "title": "工業用不動産の稼働率が約90％に、Savills調査",
+    "summary": "Savillsベトナムの調査（2026年下半期、南北の主要11市場）によると、工業用地の供給は約3万9,000ha、レンタル工場・倉庫は約1,800万㎡で、稼働率は90％近くに達した（要確認）。レンタル工場・倉庫の平均賃料は月1㎡あたり約5ドルとしている。",
+    "impact": "主要工業団地では空き区画・空き工場が限られつつあり、賃料上昇や入居までの期間の長期化が起こる可能性がある。進出・増設を検討する企業は候補地の確保を早めに進めたい。",
+    "src": {
+     "t": "VnEconomy「Industrial property occupancy rate reaches nearly 90%」",
+     "url": "https://en.vneconomy.vn/industrial-property-occupancy-rate-reaches-nearly-90.htm",
+     "d": "2026-12-06"
+    }
+   },
+   {
+    "p": "E",
+    "title": "ホーチミン市の2026年GRDP成長率、10.12％の見込み",
+    "summary": "ホーチミン市の2026年の域内総生産（GRDP）成長率は10.12％と見込まれ、輸出額は1,119.3億ドルで前年比10％増、外国人訪問者は約1,100万人で28.5％増とされた（要確認）。2027年のGRDP成長目標は10.4％超としている。",
+    "impact": "南部最大の市場で消費・物流需要の拡大が続く見込みで、販売拠点や物流網の拡充を検討する材料になる。一方、人件費や賃料の上昇圧力にも注意したい。",
+    "src": {
+     "t": "VnEconomy「HCM City's 2026 GRDP growth estimated at 10.12%」",
+     "url": "https://en.vneconomy.vn/hcm-citys-2026-grdp-growth-estimated-at-1012.htm",
+     "d": "2026-12-04"
+    }
+   },
+   {
+    "p": "S",
+    "title": "北部に寒気、ハノイは10日に最高気温が8度低下へ",
+    "summary": "国家水文気象予報センターによると、季節外れの暖かさが続いていた北部に12月10日から寒気が流れ込む。ハノイの最高気温は30度から22度前後に下がり、14日には最低17度・最高20度程度まで冷え込む見通し。",
+    "impact": "急な気温変化で体調を崩しやすく、寒気の流入時は大気汚染が悪化しやすい傾向もあるため、駐在員・帯同家族は体調管理とAQIの確認を心がけたい。",
+    "src": {
+     "t": "Dtinews「Cold air set to end unseasonable winter warmth in northern Vietnam」",
+     "url": "https://dtinews.dantri.com.vn/vietnam-today/cold-air-set-to-end-unseasonable-winter-warmth-in-northern-vietnam-20261206214813724.htm",
+     "d": "2026-12-06"
+    }
+   },
+   {
+    "p": "T",
+    "title": "配車アプリのバイク、9都市で2030年に全面電動化を提案",
+    "summary": "建設省は交通分野のグリーンエネルギー転換に関する首相決定案を公表し、意見を募っている。ハノイ、ホーチミン市など9都市で配車・配送アプリのバイクを2030年までに100％電動またはグリーンエネルギー車に転換し、ハノイとホーチミン市ではバス・タクシー・8席未満の契約旅客車も2030年までに全面転換する案。2028年からは新規投資の小型貨物車（3,500kg以下）なども対象とする。",
+    "impact": "案の段階だが、配送・社用車・送迎車両の調達計画に影響する可能性がある。物流や車両関連の企業は決定の確定内容と充電インフラ整備の進み方に注目したい。",
+    "src": {
+     "t": "VnEconomy「Vietnam proposes 100% electric app-based motorbikes in nine cities by 2030」",
+     "url": "https://en.vneconomy.vn/vietnam-proposes-100-electric-app-based-motorbikes-in-nine-cities-by-2030.htm",
+     "d": "2026-12-05"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-04",
   "date": "2026-12-04",
   "items": [
