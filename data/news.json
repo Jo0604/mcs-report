@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-08",
+  "date": "2026-12-08",
+  "items": [
+   {
+    "p": "P",
+    "title": "越チェコ首脳会談、共同声明採択　2030年に貿易額50億ドル目標",
+    "summary": "レ・ミン・フン首相とチェコのバビシュ首相が12月7日にハノイで会談し、共同声明を採択、戦略的パートナーシップの2027〜2029年行動計画を交換した。2026年1〜9月の二国間貿易額は24億ドルで2025年通年（23億ドル）を上回っており、2030年に50億ドルを目指す。協力分野には交通インフラ・鉄道、エネルギー転換、原子力、デジタル化、医療、鉱物、労働などが挙がり、科学技術・イノベーションが新たな柱に位置付けられた。",
+    "impact": "会談ではEU・ベトナム投資保護協定（EVIPA）の批准やベトナム産水産物へのIUU「イエローカード」解除にも触れられた。欧州向け輸出や欧州企業との連携を考える日系企業は、行動計画の具体化とEU側の動きに注目したい。",
+    "src": {
+     "t": "ベトナム政府ポータル「Vietnamese, Czech Prime Ministers hold talks in Ha Noi」",
+     "url": "https://en.baochinhphu.vn/vietnamese-czech-prime-ministers-hold-talks-in-ha-noi-111261207143637003.htm",
+     "d": "2026-12-07"
+    }
+   },
+   {
+    "p": "E",
+    "title": "コクヨ、ティエンロンへの公開買付けを登録　取締役5人も選任",
+    "summary": "文具大手ティエンロン（TLG）の臨時株主総会で、コクヨが推薦した日本人5人の取締役選任が承認された（2027年1月1日付）。コクヨ子会社のSynergy Investing Asiaは約1,755万株（資本金の18.19％）を1株7万5,327ドンで公開買付けすると登録し、全量取得なら総額約1兆3,230億ドン。間接保有比率は約46.82％から約65.01％に上がり、TLGは子会社になる見通し。",
+    "impact": "国家競争委員会は承認条件として、ベトナムでの研究開発投資を前年比で毎年30億ドン増やすこと（5年以上）を求めた。日系企業によるベトナム有力ブランドの買収事例として、買付け期間や経営統合の進み方、当局が付けた条件が今後の参考になる可能性がある。",
+    "src": {
+     "t": "VnExpress「Người Nhật thay ông Cô Gia Thọ vào lãnh đạo Thiên Long」",
+     "url": "https://vnexpress.net/nguoi-nhat-thay-ong-co-gia-tho-vao-lanh-dao-thien-long-5153222.html",
+     "d": "2026-12-07"
+    }
+   },
+   {
+    "p": "E",
+    "title": "韓国の半導体輸出、ベトナム向けが246億ドルで3位",
+    "summary": "韓国産業研究院（KIET）の報告によると、2025年の韓国の半導体輸出のうちベトナム向けは246億ドル（要確認）で、中国（478億ドル）、台湾（363億ドル）に次ぐ3位、全体の14％超を占めた。ベトナムに進出した韓国企業の2025年の半導体輸出は143億ドル（要確認）で、2019年の約10倍、うちメモリーが90.8％だった。",
+    "impact": "ベトナムが韓国系電子・半導体の組立・後工程の拠点として存在感を高めていることを示す数字。部品・素材・物流などで韓国系サプライチェーンと取引する日系企業には商機となる可能性がある一方、人材や工業用地の取り合いにも注意したい。",
+    "src": {
+     "t": "Tuoi Tre News「Vietnam emerges as S.Korean chip hub as exports hit $24.6bn」",
+     "url": "https://news.tuoitre.vn/vietnam-emerges-as-skorean-chip-hub-as-exports-hit-246bn-103261207180548514.htm",
+     "d": "2026-12-07"
+    }
+   },
+   {
+    "p": "S",
+    "title": "北部で12月の最高気温記録が相次ぐ　ハノイ・ランで33.5度",
+    "summary": "国家水文気象予報センターによると、全国42観測所で12月の日最高気温が記録を更新または並び、うち39カ所が更新した。ハノイのラン観測所は33.5度と従来記録を2度上回り、フート省ホアビンでは34.6度を観測した。強いエルニーニョが要因で、12月の北部・北中部の気温は平年より2〜3度高い見通し。",
+    "impact": "12月としては異例の暑さだが、寒気の南下で数日のうちに気温が大きく下がる予報も出ており、寒暖差による体調管理に気を付けたい。エルニーニョが続けば2027年乾季の電力需給や水不足に響く可能性もあり、工場の操業計画では注目しておきたい。",
+    "src": {
+     "t": "VnExpress International「Hanoi temperature tops 33 C in the middle of winter as dozens of heat records fall nationwide」",
+     "url": "https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-fall-nationwide-5153379.html",
+     "d": "2026-12-08"
+    }
+   },
+   {
+    "p": "T",
+    "title": "国産AIのAI Hay、シンガポール系ファンド主導で追加調達",
+    "summary": "ベトナムのAIスタートアップAI Hayが、シンガポールのGentree Fund主導で新たな資金を調達し、累計調達額は2,600万ドル超となった（要確認）。2025年7月のシリーズA（1,000万ドル）以降、利用者数は約3倍、売上はこの半年で6倍に伸びたという。国内に置いた数百基のGPUによる自社基盤で運用コストを約90％削減したとしている。",
+    "impact": "ベトナム語に強い国産AIサービスと国内計算基盤の整備が進んでいる。現地向けの業務効率化や顧客対応でAI活用を考える日系企業は、データの国内保管や個人データ保護規制への対応も含めて選択肢を比べるとよい。",
+    "src": {
+     "t": "Tuoi Tre News「Vietnamese AI startup raises fresh funding led by Singapore-based fund as user base nearly triples」",
+     "url": "https://news.tuoitre.vn/vietnamese-ai-startup-raises-fresh-funding-led-by-singapore-based-fund-as-user-base-nearly-triples-103261207185112499.htm",
+     "d": "2026-12-07"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-07",
   "date": "2026-12-07",
   "items": [
