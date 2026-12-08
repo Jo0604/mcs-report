@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "items": [
+   {
+    "p": "P",
+    "title": "個人事業世帯の税、2027年から売上基準を3段階に",
+    "summary": "財務省税務局の担当者は12月7日、11月20日に国会で可決された税法改正により、2027年1月1日から個人事業世帯・個人事業者の税の扱いが年間売上で3段階に分かれると説明した。売上10億ドン以下は個人所得税が免除、10億超〜100億ドンは売上課税と所得課税を選べ、100億ドン超は所得課税が義務となる。選択できる上限は従来の30億ドンから100億ドンに上がる。",
+    "impact": "売上10億ドン超の事業者には電子インボイスの使用が求められ、TikTok ShopやShopeeなど決済機能のあるEC経由の販売では、プラットフォームが税を源泉徴収・申告する。個人事業者から仕入れる日系企業は、取引先のインボイス発行状況や細則の公表に注目したい。",
+    "src": {
+     "t": "VnEconomy「Vietnam sets three revenue thresholds for e-commerce household businesses from 2027」",
+     "url": "https://en.vneconomy.vn/vietnam-sets-three-revenue-thresholds-for-e-commerce-household-businesses-from-2027.htm",
+     "d": "2026-12-08"
+    }
+   },
+   {
+    "p": "E",
+    "title": "米商務省、越製エアコンプレッサーに反ダンピング仮決定",
+    "summary": "米商務省は11月30日、ベトナム・中国・マレーシア製の据置型・可搬型エアコンプレッサーについて反ダンピング調査の仮決定を出した。ベトナムの税率は、個別調査対象企業で最大89.37％、全国一律税率は140.39％（要確認）。最終決定は2027年4月の見込みで、米国際貿易委員会（ITC）の損害認定も肯定的な場合に確定する。",
+    "impact": "別途、相殺関税（補助金）調査も9月に仮決定が出ている。ベトナムから米国へ機械類を輸出する日系メーカーは、対象品目の範囲や最終決定の時期、原産地の扱いを確認しておきたい。",
+    "src": {
+     "t": "VnEconomy「US sets preliminary antidumping duties on Vietnamese air compressors」",
+     "url": "https://en.vneconomy.vn/us-sets-preliminary-antidumping-duties-on-vietnamese-air-compressors.htm",
+     "d": "2026-12-08"
+    }
+   },
+   {
+    "p": "E",
+    "title": "1〜11月の外国人訪問者2,160万人、2027年目標は2,800万〜2,900万人",
+    "summary": "文化・スポーツ・観光省によると、2026年1〜11月の外国人訪問者数は2,160万人、国内旅行者は1億4,200万人、観光総収入は推計1,027兆ドン（約400億ドル）だった。ファム・ティ・タイン・チャ副首相は12月7日、2027年に外国人訪問者2,800万〜2,900万人を目指す方針を改めて示した。",
+    "impact": "訪問者の増加はホテル・航空・小売など観光関連の需要を押し上げる可能性がある。一方で、年末年始やテト期の航空券・ホテルの価格や予約状況には早めに注意したい。",
+    "src": {
+     "t": "VnEconomy「Vietnam targets 28-29 million international tourists in 2027」",
+     "url": "https://en.vneconomy.vn/vietnam-targets-28-29-million-international-tourists-in-2027.htm",
+     "d": "2026-12-08"
+    }
+   },
+   {
+    "p": "S",
+    "title": "ハノイ・ザーラム空港で国際防衛展、周辺道路の回避を呼びかけ",
+    "summary": "ベトナム国際防衛展2026が12月10〜13日、ハノイのザーラム空港（ボーデー・ロンビエン地区）で開かれる。交通警察は12月8〜13日、コーリン、グエン・ヴァン・クー、ダム・クアン・チュン、ホン・ティエンの各通りを避けるよう呼びかけ、7か所で迂回誘導を行う。一般公開は12日9〜17時、13日9〜15時（入場無料）。",
+    "impact": "ロンビエン地区に住む駐在員や、同地区・国道5号方面へ移動する企業は、期間中の渋滞を見込んで、ドンチュー橋・チュオンズオン橋・タインチー橋経由など迂回ルートの利用や出発時間の調整を検討したい。",
+    "src": {
+     "t": "VnExpress「Lộ trình tránh ùn tắc dịp Triển lãm Quốc phòng quốc tế 2026」",
+     "url": "https://vnexpress.net/lo-trinh-tranh-un-tac-dip-trien-lam-quoc-phong-quoc-te-2026-5153460.html",
+     "d": "2026-12-07"
+    }
+   },
+   {
+    "p": "T",
+    "title": "科学技術省、専用半導体の優先リストを策定へ",
+    "summary": "科学技術省のデジタル技術・AI局が、優先して開発する専用（特定用途向け）半導体のリスト案を作成し、省指導部に審査のため提出した。最先端の汎用チップではなく専用チップに重点を置く方針で、研究機関・大学・企業が優先分野を見極めやすくする狙い。正式決定の時期や具体的な品目はまだ公表されていない。",
+    "impact": "半導体設計・製造や電子部品に関わる日系企業は、リストの正式公表と、対象分野に付く可能性のある支援策（研究開発支援・税優遇など）に注目したい。",
+    "src": {
+     "t": "VnEconomy「Vietnam sets priority catalog to accelerate specialized chip development」",
+     "url": "https://en.vneconomy.vn/vietnam-sets-priority-catalog-to-accelerate-specialized-chip-development.htm",
+     "d": "2026-12-08"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-08",
   "date": "2026-12-08",
   "items": [
