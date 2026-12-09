@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "items": [
+   {
+    "p": "P",
+    "title": "首相、ベトナム・ビジネスフォーラムで投資誘致の3つの転換を表明",
+    "summary": "12月9日にハノイで開かれたベトナム・ビジネスフォーラム（VBF）2026で、レ・ミン・フン首相は投資誘致について、量から質・技術・付加価値への転換、「ベトナムへの投資」から「ベトナムと共にする投資」への転換、地方単位から産業クラスター・バリューチェーン単位への転換の3点を示した。優遇措置は技術・研究開発・人材育成・現地化の約束と結び付けるとした。2027年1月1日施行の法律の細則を準備中で、米国との貿易交渉は完了し結果を近く公表するとも述べた。",
+    "impact": "今後の投資優遇は技術移転や現地調達などの約束が条件になる可能性があり、新規投資・増資を計画する日系企業は細則の内容に注目したい。2027年1月施行法令の細則公表と、米越貿易協定の正式発表の時期・内容も確認しておきたい。",
+    "src": {
+     "t": "VietnamPlus（VNA）「PM pushes three investment shifts at Vietnam Business Forum 2026」",
+     "url": "https://en.vietnamplus.vn/pm-pushes-three-investment-shifts-at-vietnam-business-forum-2026-post356868.vnp",
+     "d": "2026-12-09"
+    }
+   },
+   {
+    "p": "P",
+    "title": "APEC2027非公式高級実務者会合が開幕、ベトナム議長年が始動",
+    "summary": "ベトナムが議長を務めるAPEC2027の非公式高級実務者会合（ISOM）が12月7〜9日、ザライ省クイニョンで開かれ、9日に開会式が行われた。テーマは「強靭性・イノベーション・繁栄の新時代を共に築く」で、生産性向上、貿易・投資、強靭性・活力・福祉の3つの優先分野が提案された。ベトナムのAPEC開催は3回目。",
+    "impact": "2027年はベトナム各地でAPEC関連会合が続く見込みで、開催都市では交通規制やホテル需要の増加が起きる可能性がある。貿易・投資分野の議題は、サプライチェーンや手続き簡素化の議論として日系企業にも関係しうる。",
+    "src": {
+     "t": "VietnamPlus（VNA）「Informal Senior Officials' Meeting in Gia Lai starts APEC Year 2027」",
+     "url": "https://en.vietnamplus.vn/informal-senior-officials-meeting-in-gia-lai-starts-apec-year-2027-post356878.vnp",
+     "d": "2026-12-09"
+    }
+   },
+   {
+    "p": "E",
+    "title": "世界銀行、2026年成長率9.2％予測　過去30年で最速",
+    "summary": "世界銀行は12月9日、ベトナム経済報告（2026年12月版）を公表し、2026年のGDP成長率を9.2％と予測した。過去30年で最も速い伸びで、第3四半期は10％近くに達した。2027年は8.6％、2028年は8.2％と見込む。リスクとしてエネルギー価格の変動、世界のAI投資の減速、貿易制限の強化、気候ショックを挙げ、成長が輸入と信用に依存し金融環境が引き締まりつつあると指摘した。",
+    "impact": "高成長が続く一方、報告は信用拡大から生産性重視への転換や銀行監督の強化を提言しており、今後の金融政策や与信環境が変わる可能性がある。現地での資金調達や取引先の与信管理で注目したい。",
+    "src": {
+     "t": "VietnamPlus（VNA）「Vietnam on track for fastest economic growth in three decades: WB」",
+     "url": "https://en.vietnamplus.vn/vietnam-on-track-for-fastest-economic-growth-in-three-decades-wb-post356884.vnp",
+     "d": "2026-12-09"
+    }
+   },
+   {
+    "p": "S",
+    "title": "ハノイの大気汚染続く、平均AQI169で「不健康」",
+    "summary": "ハノイでは12月9日朝も大気汚染が続き、IQAirのデータで午前9時の平均AQIは169と「不健康」の水準だった（要確認）。バーディン区チューヴァンアン通りで190、タイホー区クアンカインで181を記録し、主な汚染物質はPM2.5（約81.5µg/m³）だった。10日から北部に寒気が入り、風や雨で改善が見込まれる。",
+    "impact": "屋外での激しい運動を控え、PM2.5対応マスクの着用やAQIの確認が勧められている。子どもや高齢者、妊娠中の家族がいる駐在員家庭は、外出や通学時の対策に注意したい。",
+    "src": {
+     "t": "DTiNews（Dân trí）「Hanoi air quality remains poor, with several areas recording high AQI」",
+     "url": "https://dtinews.dantri.com.vn/vietnam-today/hanoi-air-quality-remains-poor-with-several-areas-recording-high-aqi-20261209104917505.htm",
+     "d": "2026-12-09"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ベトテル、ハノイとホーチミンでAIデータセンター2拠点を開所",
+    "summary": "ベトテルは12月8日、ハノイのアンカイン、ホーチミン市のホアンホアタムの2つのAI向けデータセンターを開所し、計60MWの容量を加えた。ラック当たり最大60kWに対応し、NVIDIAのH200、B200、B300 GPUをクラウドで貸し出す。同社は17拠点・計141.5MWとなり、国内データセンター容量の約40％を占める。2030年に20拠点・350MWを目指す。",
+    "impact": "国内でGPU計算資源を借りられる選択肢が増え、データの国内保管が求められる業務やAI開発を行う日系企業にとって検討材料になる可能性がある。料金や利用条件は事業者に確認したい。",
+    "src": {
+     "t": "VietnamPlus（VNA）「Viettel opens AI data centres in Hanoi, Ho Chi Minh City」",
+     "url": "https://en.vietnamplus.vn/viettel-opens-ai-data-centres-in-hanoi-ho-chi-minh-city-post356832.vnp",
+     "d": "2026-12-09"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-09",
   "date": "2026-12-09",
   "items": [
