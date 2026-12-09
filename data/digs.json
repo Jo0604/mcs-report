@@ -1,5 +1,112 @@
 [
  {
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "tag": "物価（インフレ・燃料価格）",
+  "title": "「物価1.41%下落」はデフレか：下げの7割強は交通、前年比は+3.14%",
+  "hook": {
+   "value": "−1.41%",
+   "label": "11月の消費者物価・前月比（統計局）"
+  },
+  "summary": "ベトナムの11月の消費者物価は前月比1.41%下がった。ただ下げ幅のうち1.05ポイントは交通で、11月からガソリンの特別消費税がゼロになったことなどでガソリン価格が1か月で21.5%下がったのが主因だ。前年同月比ではなお3.14%上がっており、1〜11月の平均は4.44%と目標の「4.5%前後」に近い。月の下落は物価全体が下がり続ける「デフレ」ではなく、燃料価格が一度に下がった一時的な段差と読むのが筋だ。",
+  "facts": [
+   "11月の消費者物価は前月比1.41%下落、前年12月比2.94%上昇、前年同月比3.14%上昇。1〜11月平均は前年同期比4.44%上昇（ベトナム統計局・2026年12月3日）",
+   "前月比で交通が10.51%下がり、物価全体を1.05ポイント押し下げた。品目別ではガソリン21.5%、軽油5.7%、航空運賃6.07%の下落。食品・外食は0.78%下落で0.28ポイントの押し下げ（ベトナム統計局〔VietnamPlus・Người Quan Sát報道〕・2026年12月3日）",
+   "食品・エネルギーなどを除くコアインフレは前月比0.11%下落、前年同月比3.68%上昇、1〜11月平均4.19%上昇（ベトナム統計局・2026年12月3日）",
+   "政府決議45/2026/NQ-CPで、各種ガソリンの特別消費税を2026年11月1日から2027年3月31日まで0%とした。通常の税率は無鉛ガソリン10%、E5が8%、E10が7%（ベトナム政府・2026年10月31日、法律新聞・Việt Báo報道）",
+   "E5 RON92の上限価格は11月1日から19日までに5回下がり、合計で1リットルあたり7,451ドン安い18,576ドンになった（CafeF・2026年11月20日）",
+   "前年同月比の上昇率は10月の5.09%から11月は3.14%に縮んだ。2026年の物価目標は平均「4.5%前後」で、2027年も同じ「4.5%前後」とされた（ベトナム統計局・2026年11月3日／ベトナム国会・2025年11月13日、2026年11月30日報道）"
+  ],
+  "compare": {
+   "title": "消費者物価の上昇率（2025年・年平均）",
+   "unit": "%（前年比）",
+   "labels": [
+    "ベトナム",
+    "日本",
+    "世界",
+    "インドネシア",
+    "フィリピン",
+    "マレーシア",
+    "タイ"
+   ],
+   "values": [
+    3.31,
+    3.17,
+    3.04,
+    1.91,
+    1.66,
+    1.38,
+    -0.13
+   ],
+   "note": "2025年の年平均。各国の消費者物価指数の前年比で、品目の構成や算出方法は国ごとに異なる。ベトナムの2026年1〜11月平均は4.44%（統計局）だが、他国の2026年通年値はまだそろわないため、比較は2025年でそろえた。",
+   "src": "世界銀行 World Development Indicators（FP.CPI.TOTL.ZG、2026年10月8日更新）"
+  },
+  "view": [
+   "「物価が1.41%下がった」という見出しは、日本の読者には「デフレ」を連想させやすい。しかし中身を分けると、下げ幅1.41ポイントのうち1.05ポイント、つまり7割強は交通の値下がりによるものだ。11月からガソリンの特別消費税がゼロになり、国際価格の下落も重なって、ガソリンは1か月で21.5%下がった。食品・エネルギーを除くコアは前月比0.11%の小幅な下落にとどまり、前年同月比では3.68%上がっている。物価全体がじわじわ下がり続けるデフレとは別物で、燃料という1つの品目が大きく動いた「段差」だ。",
+   "水準で見ると、ベトナムの物価上昇は低いわけではない。2025年の上昇率は3.31%で、日本（3.17%）や世界平均（3.04%）とほぼ同じ帯にあり、インドネシア・フィリピン・マレーシアの1%台、マイナスのタイよりは高い。2026年は1〜11月平均で4.44%と前年より加速しており、住居・電気・水道・建材（6.64%）と交通（6.54%）が平均を押し上げてきた。11月の下落は、その上昇の一部を減税が打ち消した形と言える。",
+   "注意したいのは、この減税が2027年3月31日までの期限付きだという点だ。税率が通常に戻れば、ガソリンは再び一段上がり、前年同月比の数字も跳ねやすくなる。2027年の目標も「4.5%前後」であり、11月の前年比3.14%という低めの数字がそのまま続くと見るのは早い。焦点は国際的な燃料価格と、4月以降の税率の扱い次第だ。"
+  ],
+  "counter": "燃料以外でも物価の勢いは落ちてきているという見方もある。前年同月比は10月の5.09%から11月は3.14%に縮み、コアも前月比でわずかにマイナスになった。国際的な燃料価格が低い水準で落ち着けば、減税が終わっても上昇率は目標を下回って推移する可能性がある。逆に、燃料価格が再び上がれば、減税終了と重なって春先に物価が大きく動くリスクもある。",
+  "impact": "日本企業にとっては、賃上げ率や取引価格の見直しを、11月のような単月の上下ではなく前年同月比やコア（3.68%）で考えるのが安全だ。物流では、ガソリンの21.5%に対してトラックが使う軽油の下落は5.7%にとどまっており、輸送費が同じだけ下がるわけではない。燃料サーチャージや価格改定条項がある契約は、2027年4月の減税期限を前提に、再上昇の場面を想定しておきたい。駐在員の生活費では、ガソリン代は一時的に下がっても、家賃・電気・水道を含む住居関連は年平均6%台で上がってきた点を見ておきたい。",
+  "sources": [
+   {
+    "t": "ベトナム統計局：Consumer Price Index (CPI), Gold Price Index and US Dollar Price Index in November and in eleven months of 2026",
+    "url": "https://www.nso.gov.vn/en/data-and-statistics/2026/12/consumer-price-index-cpi-gold-price-index-and-us-dollar-price-index-in-november-and-in-eleven-months-of-2026/",
+    "d": "2026-12-03"
+   },
+   {
+    "t": "VietnamPlus：Consumer price index falls 1.41% in November",
+    "url": "https://en.vietnamplus.vn/consumer-price-index-falls-141-in-november-post356480.vnp",
+    "d": "2026-12-03"
+   },
+   {
+    "t": "Người Quan Sát：CPI tháng 11 bất ngờ giảm sau giá xăng giảm tới 21,5%",
+    "url": "https://nguoiquansat.vn/cpi-thang-11-bat-ngo-giam-sau-gia-xang-giam-toi-21-5-331459.html",
+    "d": "2026-12-03"
+   },
+   {
+    "t": "ベトナム政府：決議45/2026/NQ-CP",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/45_2026_nq-cp_31102026-signed.signed.pdf",
+    "d": "2026-10-31"
+   },
+   {
+    "t": "Luật sư Việt Nam：Chính thức áp thuế tiêu thụ đặc biệt 0% với xăng",
+    "url": "https://lsvn.vn/chinh-thuc-ap-thue-tieu-thu-dac-biet-0-voi-xang-a181901.html",
+    "d": "2026-11"
+   },
+   {
+    "t": "Việt Báo：Giá xăng đồng loạt giảm mạnh sau khi thuế tiêu thụ đặc biệt được hạ về 0",
+    "url": "https://vietbao.vn/gia-xang-dong-loat-giam-manh-sau-khi-thue-tieu-thu-dac-biet-duoc-ha-ve-0-614085.html",
+    "d": "2026-11-01"
+   },
+   {
+    "t": "CafeF：Giá xăng, dầu trong nước giảm bao nhiêu từ đầu tháng 11 đến nay?",
+    "url": "https://cafef.vn/gia-xang-dau-trong-nuoc-giam-bao-nhieu-tu-dau-thang-11-den-nay-188261120080110292.chn",
+    "d": "2026-11-20"
+   },
+   {
+    "t": "ベトナム統計局：CPI, Gold Price Index and US Dollar Price Index in October and ten months of 2026",
+    "url": "https://www.nso.gov.vn/en/data-and-statistics/2026/11/consumer-price-index-cpi-gold-price-index-and-us-dollar-price-index-in-october-and-ten-months-of-2026/",
+    "d": "2026-11-03"
+   },
+   {
+    "t": "ベトナム政府電子新聞：National Assembly approves 2026 socio-economic development plan",
+    "url": "https://en.baochinhphu.vn/national-assembly-approves-2026-socio-economic-development-plan-111251113100255643.htm",
+    "d": "2025-11-13"
+   },
+   {
+    "t": "VietNamNet：NA resolution sets target of at least 10% GDP growth for 2027",
+    "url": "https://vietnamnet.vn/en/na-resolution-sets-target-of-at-least-10-gdp-growth-for-2027-2580382.html",
+    "d": "2026-11-30"
+   },
+   {
+    "t": "世界銀行：Inflation, consumer prices (annual %) FP.CPI.TOTL.ZG",
+    "url": "https://api.worldbank.org/v2/country/VNM;JPN;THA;IDN;PHL;MYS;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2024:2025",
+    "d": "2026-10-08"
+   }
+  ]
+ },
+ {
   "id": "2026-12-07",
   "date": "2026-12-07",
   "tag": "製造業（裾野産業・現地調達）",
