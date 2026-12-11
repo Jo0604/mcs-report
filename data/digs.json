@@ -1,5 +1,68 @@
 [
  {
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "tag": "デジタル（データセンター）",
+  "title": "「国内DC容量の4割」は何MWか：73MWから約350MWまで物差しで約5倍",
+  "hook": {
+   "value": "約40%",
+   "label": "ベトテルの国内DC容量シェア（同社発表）"
+  },
+  "summary": "ベトテルがAIデータセンター2拠点を開き、自社容量141.5MWは国内の約4割と発表した。ただ「国内のデータセンター容量」は、出典によって73MWから約350MW（逆算）まで約5倍の幅がある。規模を比べる前に、何を数えた数字かをそろえる必要がある。",
+  "facts": [
+   "ベトテルは12月8日にハノイとホーチミン市でAI向けデータセンター2拠点（計60MW）を開所し、17拠点・計141.5MWで国内容量の約40%を占めるとした。2030年に20拠点・350MWが目標（VietnamPlus/VNA・2026年）。",
+   "141.5MWが国内の40%なら、国内全体は約350MWと逆算できる（編集部試算・2026年）。",
+   "一方、ベトテルIDCの社長は8月時点で国内の設置容量を約104MWとし、2030年に約600MWへ5〜6倍になると予測した（VnExpress/VNA・2026年）。",
+   "不動産サービス大手の集計では、ハノイとホーチミン市の稼働容量は約73MW、2030年までの計画は137MW（Cushman & Wakefield・2026年）。",
+   "米商務省の市場情報は、科学技術省の報告として稼働中41拠点・計221MWを挙げている（米商務省・2025年、要確認）。",
+   "比較の目安として、IDC Japanは日本の事業者データセンターのIT機器向け電力容量を2024年末で2,365.8MVAと推計し、マレーシア・ジョホールの稼働容量は2026年上期で1,110MWとされる（IDC Japan・2025年、Cushman & Wakefield・2026年、いずれも要確認）。"
+  ],
+  "view": [
+   "同じ「国内のデータセンター容量」でも、73MW、104MW、221MW、約350MWと数字がばらつく。違いは主に3つの物差しにある。対象地域（ハノイとホーチミン市だけか全国か）、数える電力（IT機器に届く電力か、冷却まで含めた受電・設計容量か）、範囲（稼働中か、建設中・通信会社の自社用まで含むか）だ。今回の141.5MWと40%も、どの定義で計算したかは公表されていない。8月に同社CEOが示した国内104MWより、開所前の同社容量（約81.5MW）の方が大きく見える点も、定義の違いを示唆している。",
+   "国際比較でも同じ注意が要る。日本の2,365.8MVA（IT電力）を人口で割ると100万人あたり約19、ベトナムを104MWで割ると約1、350MWなら約3.5。日本との差は約18倍にも約5倍にもなる。単位（MVAとMW）も定義も違うので、言えるのは「日本やジョホールより1桁小さい規模で、これから増える段階」というところまでだ。",
+   "数字が示すのは、規模の大小よりも伸びしろと制約だ。各社の2030年計画を足すと現在の数倍になるが、新たな100MW級の電力接続には2〜3年かかるとされる（Cushman & Wakefield）。焦点は建物よりも、電力をどれだけ早く確保できるかにある。"
+  ],
+  "counter": "容量の定義がばらつくのは新しい市場では普通で、どの数字でも「数年で数倍」という方向は一致している。小さく見積もる数字だけを見て、需要の伸びや投資の勢いを過小評価するのも読み違いになる。",
+  "impact": "国内でGPUを借りられる選択肢が増え、個人データの国内保管が求められる業務では検討材料になる。ただし事業者の「容量」や「シェア」は定義が各社で違うため、比較の際はIT電力（kW/ラック）、稼働済みか、冗長構成（Tier）、電力契約の確保状況を同じ条件で確認したい。進出や拡張でサーバーを置く企業は、電力接続の待ち時間を計画に織り込む必要がある。",
+  "sources": [
+   {
+    "t": "VietnamPlus（VNA）「Viettel opens AI data centres in Hanoi, Ho Chi Minh City」",
+    "url": "https://en.vietnamplus.vn/viettel-opens-ai-data-centres-in-hanoi-ho-chi-minh-city-post356832.vnp",
+    "d": "2026-12-09"
+   },
+   {
+    "t": "TechNode Global「Vietnam's telco Viettel opens 2 AI data centers of 60 MW, targets 350 MW by 2030」",
+    "url": "https://technode.global/2026/12/09/vietnams-telco-viettel-opens-2-ai-data-centers-of-60-mw-targets-350-mw-by-2030/",
+    "d": "2026-12-09"
+   },
+   {
+    "t": "VnExpress International（VNA）「Vietnam data center boom draws billions of dollars as AI demand accelerates」",
+    "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-data-center-boom-draws-billions-dollars-as-ai-demand-accelerates-5113451.html",
+    "d": "2026-08-26"
+   },
+   {
+    "t": "Cushman & Wakefield「Vietnam emerges as a data centre growth market」",
+    "url": "https://www.cushmanwakefield.com/en/vietnam/news/2026/03/vietnam-emerges-as-a-data-centre-growth-market",
+    "d": "2026-04-07"
+   },
+   {
+    "t": "Cushman & Wakefield「Asia Pacific data centre development pipeline」",
+    "url": "https://www.cushmanwakefield.com/en/vietnam/news/2026/08/asia-pacific-data-centre-development-pipeline",
+    "d": "2026-08-05"
+   },
+   {
+    "t": "米国商務省 国際貿易局「Vietnam Data Centers」",
+    "url": "https://www.trade.gov/market-intelligence/vietnam-data-centers",
+    "d": "2025-08-26"
+   },
+   {
+    "t": "@IT「IDCが電力容量予測を発表」（IDC Japan）",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2502/21/news074.html",
+    "d": "2025-02-21"
+   }
+  ]
+ },
+ {
   "id": "2026-12-09",
   "date": "2026-12-09",
   "tag": "物価（インフレ・燃料価格）",
