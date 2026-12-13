@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "items": [
+   {
+    "p": "P",
+    "title": "輸出入貨物の保税倉庫・CFS等の設置条件を新政令で規定",
+    "summary": "政府は政令439/2026/NĐ-CPを公布し、保税倉庫・保税ヤード、CFS（混載貨物の仕分け場所）、航空貨物倉庫、宅配便集積所などの設置・運営条件を定めた。港湾・国際空港などの保税倉庫は倉庫面積1,000㎡以上、それ以外は土地4,000㎡以上（倉庫1,000㎡以上を含む）などの最低面積に加え、税関の電子データシステムとのオンライン接続、出入口などを24時間撮影し税関へ配信するカメラ（映像は6カ月以上保存）を求める。2027年2月1日に施行される。",
+    "impact": "保税倉庫やCFSを運営・利用する物流会社や製造業は、既存施設に経過措置があるかどうか、システム接続やカメラ設置の要件を満たしているかを施行前に確認しておきたい。",
+    "src": {
+     "t": "VietnamPlus「Quy định mới về điều kiện thành lập kho, bãi phục vụ hàng hóa xuất nhập khẩu」",
+     "url": "https://www.vietnamplus.vn/quy-dinh-moi-ve-dieu-kien-thanh-lap-kho-bai-phuc-vu-hang-hoa-xuat-nhap-khau-post1154108.vnp",
+     "d": "2026-12-11"
+    }
+   },
+   {
+    "p": "E",
+    "title": "米越貿易協定、G20で署名へ　越は米工業品の関税をゼロに",
+    "summary": "米通商代表部（USTR）のグリア代表は13日の米テレビ番組で、ベトナムが米国の工業製品すべての関税をゼロにし、農産品もほぼすべての関税を撤廃すると述べた。トランプ大統領は米マイアミ近郊でのG20首脳会議の場で、14日（米国時間）にトー・ラム書記長兼国家主席と協定に署名する予定。米国がベトナム製品に課す税率について、グリア代表は明らかにしなかった。",
+    "impact": "対米輸出品にかかる関税率や原産地（迂回輸出）に関する条件は、在越日系メーカーのコストやサプライチェーンに直結する可能性がある。署名後に公表される協定本文と発効日を確認したい。",
+    "src": {
+     "t": "Reuters（GMA News転載）「Vietnam to cut tariffs on US industrial goods to zero, US trade chief says」",
+     "url": "https://www.gmanetwork.com/news/money/economy/1012540/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says/story/",
+     "d": "2026-12-14"
+    }
+   },
+   {
+    "p": "S",
+    "title": "北部に寒気が相次ぎ流入、ハノイは22日にかけ最低15℃も",
+    "summary": "国家水文気象予報センターによると、14日に寒気が北部に到達し、ハノイは雨で最高気温約23℃、最低18〜20℃となる。15〜22日にはさらに2回の寒気が予想され、ハノイの最低気温は期間の後半に15℃前後まで下がる可能性がある。",
+    "impact": "朝晩の冷え込みが強まるため、駐在員や帯同家族は体調管理に気を付けたい。寒気の時期は大気が滞留しやすく、大気質の情報もあわせて確認しておきたい。",
+    "src": {
+     "t": "VietNamNet「Hanoi braces for rain and lows of 15°C as cold fronts sweep northern Vietnam」",
+     "url": "https://vietnamnet.vn/en/hanoi-braces-for-rain-and-lows-of-15c-as-cold-fronts-sweep-northern-vietnam-2584723.html",
+     "d": "2026-12-13"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ハノイ市、科学技術基金と行政アプリ「iHanoi」を始動",
+    "summary": "ハノイ市は12日、TECHFEST Vietnam 2026にあわせて「ハノイ科学技術・イノベーション発展基金（HANSTIF）」を立ち上げた。研究開発、技術移転、研究成果の事業化、スタートアップ、融資の利子補給などを支援する。あわせて、住民と企業向けの行政サービスを一つにまとめるアプリ「iHanoi」と、支援策を調べて申請できるポータル「HanoiNext」も公開した。基金の規模は公表されていない。",
+    "impact": "ハノイで研究開発やデジタル関連事業を行う日系企業は、HanoiNextで公表される支援策の対象要件や申請手続きに注目したい。",
+    "src": {
+     "t": "VietnamPlus「Hà Nội chính thức ra mắt quỹ phát triển KHCN và đổi mới sáng tạo HANSTIF」",
+     "url": "https://www.vietnamplus.vn/ha-noi-chinh-thuc-ra-mat-quy-phat-trien-khcn-va-doi-moi-sang-tao-hanstif-post1154239.vnp",
+     "d": "2026-12-12"
+    }
+   },
+   {
+    "p": "T",
+    "title": "データセンターの電気料金区分、VBFの作業部会が明確化を要請",
+    "summary": "ベトナム・ビジネスフォーラム（VBF）のデジタル経済作業部会は、データセンターの電気料金区分を明確にするよう当局に求めた。現在は商工省通達60/2025/TT-BCTにより「事業用」料金が適用され、「生産用」より高い。商工省は11月中旬、データセンターの技術設備に「生産用」料金を適用する案を示しており、作業部会は区分の基準や、用途が混在する施設の計量方法の明確化を求めている。",
+    "impact": "データセンターやITインフラへの投資を検討する日系企業にとって、電気料金の区分は運営コストを大きく左右する可能性がある。商工省案が確定する時期と内容に注目したい。",
+    "src": {
+     "t": "TNGlobal「Vietnam business group seeks clarification over data center power price」",
+     "url": "https://technode.global/2026/12/11/vietnam-business-group-seeks-clarification-over-data-center-power-price/",
+     "d": "2026-12-11"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-11",
   "date": "2026-12-11",
   "items": [
