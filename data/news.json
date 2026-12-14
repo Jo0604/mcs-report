@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "items": [
+   {
+    "p": "P",
+    "title": "越米、相互貿易協定（ART）の交渉妥結で共同声明に署名",
+    "summary": "商工省によると、トー・ラム書記長兼国家主席とトランプ米大統領は越時間15日未明、米マイアミで「相互・公正・均衡貿易協定（ART）」の交渉終了に関する共同声明に署名した。協定は関税、輸入許可や技術障壁などの非関税措置、知的財産、税関、サービス、投資、デジタル貿易、経済安全保障などを対象とする。双方は署名・実施に向けた国内手続きを進めるとしており、協定本体の署名日・発効日や双方の適用税率は公表されていない。",
+    "impact": "対米輸出の関税率、原産地規則、非関税措置の具体的内容は協定本文の公表を待つ必要がある。対米輸出を行う在越日系メーカーは、本文・発効日・自社製品の税率を確認できるよう準備しておきたい。",
+    "src": {
+     "t": "VnExpress「Việt - Mỹ tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng」",
+     "url": "https://vnexpress.net/viet-my-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-5156158.html",
+     "d": "2026-12-15"
+    }
+   },
+   {
+    "p": "E",
+    "title": "HoSE、プライムボード候補131銘柄を暫定公表",
+    "summary": "ホーチミン証券取引所（HoSE）は14日、ハノイ証券取引所（HNX）との統合に先立ち、上場銘柄をプライムボードとスタンダードボードに分ける暫定分類を公表した。プライムボードは131銘柄（HoSE上場銘柄の約31.8％）で、業種別では銀行が20銘柄と最多。基準は監査済み資本金1兆ドン以上、外国人保有上限50％以上などの4条件。",
+    "impact": "区分は外国人投資家の売買や指数構成に影響する可能性がある。ベトナム株に投資する場合は、正式な分類と適用開始日の公表に注目したい。",
+    "src": {
+     "t": "VnExpress「HoSE công bố 131 cổ phiếu trong danh sách Bảng chính」",
+     "url": "https://vnexpress.net/hose-cong-bo-131-co-phieu-trong-danh-sach-bang-chinh-5156155.html",
+     "d": "2026-12-15"
+    }
+   },
+   {
+    "p": "E",
+    "title": "証券各社、銀行の不良債権は2027年半ばにピークと予測",
+    "summary": "SHS証券は、銀行の不良債権が年初から26.8％増え、9月末の不良債権比率は2.1％超になったとして、2027年4〜9月期にピークを迎えると予測した（要確認）。TCBSは、要注意債権（グループ2）が3四半期連続で増えており、今後3〜6カ月で不良債権に移る可能性があると指摘した。",
+    "impact": "住宅ローンや個人・家計事業向け融資の質の悪化は、銀行の貸出姿勢や金利に影響する可能性がある。現地で借入れを行う企業は、金融機関の融資条件の変化に注意したい。",
+    "src": {
+     "t": "VnExpress「'Nợ xấu ngân hàng có thể đạt đỉnh vào giữa năm sau'」",
+     "url": "https://vnexpress.net/no-xau-ngan-hang-co-the-dat-dinh-vao-giua-nam-sau-5156091.html",
+     "d": "2026-12-15"
+    }
+   },
+   {
+    "p": "S",
+    "title": "ハノイ交通警察、歩道走行のバイクを集中取り締まり",
+    "summary": "ハノイ市交通警察は14日朝、キムリエン地区のチュオンチン通りで歩道を走行するバイクの取り締まりを行った。政令168/2024/NĐ-CPに基づき、罰金400万〜600万ドンと運転免許の2点減点の対象となる（自宅や事務所に出入りするための歩道横断は除く）。警察は今後もパトロールを強化するとしている。",
+    "impact": "バイクタクシー（配車アプリ含む）や自社の運転手が渋滞回避で歩道を走ると、利用者側も足止めされる可能性がある。社員・運転手へ交通ルールの順守を改めて周知したい。",
+    "src": {
+     "t": "Dtinews (Dan Tri)「Hanoi cracks down on motorcyclists riding on pavements」",
+     "url": "https://dtinews.dantri.com.vn/vietnam-today/hanoi-cracks-down-on-motorcyclists-riding-on-pavements-20261214095925068.htm",
+     "d": "2026-12-14"
+    }
+   },
+   {
+    "p": "T",
+    "title": "行政手続きの28.5％、2027年末までにデータ化で完結へ",
+    "summary": "13の省庁・省庁級機関のデジタル化の点検結果によると、826の行政手続き（28.5％）が2027年末までに完全にデータに基づく処理となり、2031年までに1,129件（38.9％）に広がる見込み。業務時間の削減は年約130万時間と試算された。一方、1,774の手続きにはまだ工程表がない。",
+    "impact": "会社設立や許認可などの手続きで、紙の書類提出が減り、データ連携に切り替わる可能性がある。自社が関わる手続きが対象かどうかと、切り替え時期に注目したい。",
+    "src": {
+     "t": "VietnamPlus「Digital transformation helps save 1.3 million working hours annually across 13 ministries, agencies」",
+     "url": "https://en.vietnamplus.vn/digital-transformation-helps-save-13-million-working-hours-annually-across-13-ministries-agencies-post357153.vnp",
+     "d": "2026-12-14"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-14",
   "date": "2026-12-14",
   "items": [
