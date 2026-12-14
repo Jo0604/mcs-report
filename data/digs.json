@@ -1,5 +1,103 @@
 [
  {
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "tag": "消費（EC・ネット通販）",
+  "title": "「EC化率10%」は日本並みか：1人あたりEC支出は日本の2割強",
+  "hook": {
+   "value": "約10%",
+   "label": "小売に占めるEC（商工省・2025年）"
+  },
+  "summary": "12月12日が「国のEC（電子商取引）の日」になり、2025年のB2C市場は約310億ドル、小売全体の約10%と改めて紹介された。日本の物販EC化率9.8%と並ぶように見えるが、ベトナムはサービスを含む小売全体が分母で、日本は物販だけ。比率が近くても、1人あたりの金額は日本の2割強にとどまる。",
+  "facts": [
+   "ベトナムのB2C電子商取引の市場規模は2025年に約310億ドルで前年比25.5%増、小売・消費サービス売上全体の約10%を占める（商工省 電子商取引・デジタル経済局・2025年）。",
+   "政府は政令248/2026/ND-CPで毎年12月12日を「国の電子商取引の日」とし、2026年の市場は372億〜378億ドル（20〜21%増）と見込む（VNA・2026年）。",
+   "2025年の小売・消費サービス売上は7,000兆ドン超（約2,627億ドル）、そのうち物品の小売が76.1%（統計局・2025年）。",
+   "日本のBtoC-EC市場は26.1兆円（前年比5.1%増）、物販系分野のEC化率は9.8%で、旅行など3兆円超のサービスは比率の計算に入らない（経済産業省・2024年）。",
+   "小売に占めるネット販売の比率は、米国16.1%（2024年）、英国27.1%（2024年）、中国の物品のネット小売は26.1%（2025年）（米国勢調査局、英国家統計局、中国国家統計局）。",
+   "インターネット利用者の人口比はベトナム84.2%、日本85.5%でほぼ同じ（世界銀行／ITU・2024年）。"
+  ],
+  "compare": {
+   "title": "小売に占めるEC・ネット販売の比率（各国公式統計、2024〜2025年）",
+   "unit": "%",
+   "labels": [
+    "ベトナム",
+    "日本",
+    "米国",
+    "中国",
+    "英国"
+   ],
+   "values": [
+    10,
+    9.8,
+    16.1,
+    26.1,
+    27.1
+   ],
+   "note": "ベトナム2025年（小売・消費サービス全体が分母、サービスのEC含む）、日本2024年（物販系のみ）、米国2024年（小売業売上）、中国2025年（物品のネット小売／社会消費品小売総額）、英国2024年（年平均）。定義が各国で異なるため、水準の目安として見る。",
+   "src": "ベトナム商工省、経済産業省、米国勢調査局、中国国家統計局、英国家統計局"
+  },
+  "view": [
+   "「EC化率約10%」は日本の9.8%と同じ水準に見えるが、物差しが違う。ベトナムの分母は物品の小売にサービス（飲食・宿泊・旅行など）を足した小売・消費サービス売上全体で、分子にもサービスのネット購入が入る。日本の9.8%は物販だけで計算され、旅行や飲食の予約などは外れる。しかも310億ドルを統計局の小売・サービス全体（約2,627億ドル）で単純に割ると約11.8%、物品の小売だけ（約2,000億ドル）で割ると約15.5%になり（編集部試算）、同じ省の幹部が2026年2月には「物品小売の約11%」と述べている。10%前後という数字は、分母しだいで数ポイント動く。",
+   "金額で見ると距離ははっきりする。310億ドルを人口（約1億100万人、世界銀行・2024年）で割ると1人あたり約300ドル。日本のBtoC-EC 26.1兆円は1人あたり約21万円、1ドル150円換算で約1,400ドルで、ベトナムは日本の2割強だ（編集部試算・年は異なる）。比率が近いのは、ネットで買う習慣が日本並みに広がったからというより、分母になる小売全体もまだ小さいからだ。",
+   "一方で、ネットに届く人の割合はすでに日本とほぼ同じで、市場は年2割以上のペースで伸びている。中国や英国の2〜3割台は、決済・物流・返品の仕組みが整ったあとの水準で、ベトナムはまだその手前にいる。焦点は比率の高さより、地方への配送コストと、代金引換に頼る支払いがどこまで電子決済に置き換わるかだ。"
+  ],
+  "counter": "ベトナムのECはSNS上の個人間販売やライブコマースが多く、公式統計が拾い切れていない取引があるとの見方もある。その場合、実際の浸透度は10%より高い可能性がある。また若い人口構成を考えると、1人あたり金額の差は所得差ほどには開かないという見方も成り立つ。",
+  "impact": "日本の消費財メーカーや小売にとって、ECは「日本並みに成熟した売り場」ではなく、まだ年2割で広がる成長チャネルとして見るのが妥当だ。市場規模の資料を比べる際は、サービスを含むか、物品だけか、どの分母かを必ずそろえたい。ECの拡大に合わせて販売事業者の税務管理も強まっており、現地でEC販売を行う企業は、プラットフォーム経由の売上と申告の整合を早めに確認しておきたい。",
+  "sources": [
+   {
+    "t": "VietnamPlus（VNA）「Vietnam launches National E-commerce Day and Online Friday 2026」",
+    "url": "https://en.vietnamplus.vn/vietnam-launches-national-e-commerce-day-and-online-friday-2026-post357032.vnp",
+    "d": "2026-12-11"
+   },
+   {
+    "t": "ベトナム商工省「Cục Thương mại điện tử và Kinh tế số tổng kết công tác năm 2025」",
+    "url": "https://moit.gov.vn/tin-tuc/cuc-thuong-mai-dien-tu-va-kinh-te-so-tong-ket-cong-tac-nam-2025-va-trien-khai-nhiem-vu-nam-2026.html",
+    "d": "2025-12-24"
+   },
+   {
+    "t": "Viet Nam News「Việt Nam sees strong e-commerce growth in 2025」",
+    "url": "https://vietnamnews.vn/economy/1732871/viet-nam-sees-strong-e-commerce-growth-in-2025.html",
+    "d": "2025-12-30"
+   },
+   {
+    "t": "Thời báo Tài chính Việt Nam「Quy mô bán lẻ lĩnh vực thương mại điện tử ước đạt 31 tỷ USD trong năm 2025」",
+    "url": "https://thoibaotaichinhvietnam.vn/quy-mo-ban-le-linh-vuc-thuong-mai-dien-tu-uoc-dat-31-ty-usd-trong-nam-2025-191725.html",
+    "d": "2026-02-02"
+   },
+   {
+    "t": "VietnamPlus（VNA）「Vietnam's retail sales, service revenue up 9.2% in 2025」",
+    "url": "https://en.vietnamplus.vn/vietnams-retail-sales-service-revenue-up-92-in-2025-post335543.vnp",
+    "d": "2026-01-07"
+   },
+   {
+    "t": "経済産業省「令和6年度 電子商取引に関する市場調査の結果を取りまとめました」",
+    "url": "https://www.meti.go.jp/press/2025/08/20250826005/20250826005.html",
+    "d": "2025-08-26"
+   },
+   {
+    "t": "U.S. Census Bureau「Quarterly Retail E-Commerce Sales 4th Quarter 2024」",
+    "url": "https://www2.census.gov/historical/ecomm/24q4.pdf",
+    "d": "2025-02-19"
+   },
+   {
+    "t": "National Bureau of Statistics of China「Total Retail Sales of Consumer Goods in December 2025」",
+    "url": "https://www.stats.gov.cn/english/PressRelease/202601/t20260120_1962354.html",
+    "d": "2026-01-20"
+   },
+   {
+    "t": "Office for National Statistics「Internet sales as a percentage of total retail sales (J4MC)」",
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc",
+    "d": "2026"
+   },
+   {
+    "t": "World Bank「Individuals using the Internet (% of population)」「Population, total」",
+    "url": "https://api.worldbank.org/v2/country/VNM;JPN;CHN;USA;GBR;THA;IDN;WLD/indicator/IT.NET.USER.ZS?format=json&date=2023:2024",
+    "d": "2026"
+   }
+  ]
+ },
+ {
   "id": "2026-12-11",
   "date": "2026-12-11",
   "tag": "デジタル（データセンター）",
