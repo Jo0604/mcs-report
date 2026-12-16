@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "items": [
+   {
+    "p": "P",
+    "title": "首相指示42号、交通安全と渋滞対策の強化を各省・地方に要請",
+    "summary": "12月15日付の首相指示第42号（42/CT-TTg）は、交通秩序・安全の確保と渋滞対策の強化を関係機関に求めた。ハノイ、ホーチミン市を中心とする幹線国道・都市入口の渋滞緩和、使用年限を過ぎた車両や違法改造車の運行停止、過積載の検査強化などを盛り込む。運送会社には、運転手に運行回数・時間・売上のノルマで圧力をかけないよう求めている。",
+    "impact": "工業団地や混雑区域でのピーク時の大型トラック規制も検討課題に挙がっており、実施されれば納品・出荷の時間帯に影響する可能性がある。社用車・送迎車の使用年限と委託先運送会社の運行管理を確認し、地方当局の具体策に注目したい。",
+    "src": {
+     "t": "Công lý「Thủ tướng yêu cầu giảm ùn tắc tại các cửa ngõ Hà Nội, TP.HCM」",
+     "url": "https://congly.vn/thu-tuong-yeu-cau-giam-un-tac-tai-cac-cua-ngo-ha-noi-tp-hcm-552204.html",
+     "d": "2026-12-15"
+    }
+   },
+   {
+    "p": "P",
+    "title": "越米租税協定の改正議定書、草案で原則合意　署名はこれから",
+    "summary": "マイアミで14日に開かれた越米企業対話で、Appleを含む米企業が、二重課税回避協定を改正する議定書の早期署名と発効を両政府に求めた。両国の財務当局は議定書の草案で原則合意しており、今後は署名と各国の国内手続きに進む。協定本体は2015年7月に署名されたが、米上院の審査が終わらず発効していない。",
+    "impact": "米国の親会社・子会社や取引先との間で配当・利子・使用料などの支払いがある在越企業は、議定書の署名日、発効日、条文の公表に注目したい。現時点では未発効のため、個別の税務上の取り扱いは専門家への確認が必要となる。",
+    "src": {
+     "t": "VietnamPlus（VNA）「Vietnam, US step up efforts to sign protocol amending double taxation agreement」",
+     "url": "https://en.vietnamplus.vn/vietnam-us-step-up-efforts-to-sign-protocol-amending-double-taxation-agreement-post357228.vnp",
+     "d": "2026-12-15"
+    }
+   },
+   {
+    "p": "E",
+    "title": "ダナン市、13案件・約136兆ドンに投資承認などを交付",
+    "summary": "ダナン市は15日、2050年までの全体計画（2075年までのビジョン）の公表と投資促進会議を開いた。会議では13案件に投資方針の承認や投資登録証明書などが交付され、総投資額は約136兆ドン（約52.3億ドル）に上る。計画は10月21日付の首相決定第2016号で承認され、対象面積は約1万1,870平方キロ。",
+    "impact": "重点分野は金融・自由貿易区、リエンチエウ港や空港などの物流インフラ、先端産業、観光・海洋経済とされる。中部への進出や拠点分散を検討する企業は、用地計画、各案件の着工時期、優遇の適用条件を確認したい。",
+    "src": {
+     "t": "BNEWS（VNA）「Đà Nẵng công bố quy hoạch đến năm 2050, trao quyết định đầu tư cho 13 dự án」",
+     "url": "https://bnews.vn/da-nang-cong-bo-quy-hoach-den-nam-2050-trao-quyet-dinh-dau-tu-cho-13-du-an/467206.html",
+     "d": "2026-12-15"
+    }
+   },
+   {
+    "p": "S",
+    "title": "定期健診・スクリーニング、人口の87％にあたる8,930万人が受診",
+    "summary": "保健省は14日、ハノイで開いた2027年の業務会議で、約8,930万人（人口の87％）が定期健診・スクリーニングを受けたと発表した。国内の医療施設は約5万カ所、うち病院は1,600（公立1,200、民間400）で、電子カルテは1,284施設が導入済み。専門病院の混雑、地域格差、人員・医薬品・機器の不足が課題に挙げられた。",
+    "impact": "電子カルテの普及で、従業員の受診記録や健診結果の扱いが変わる可能性がある。日系企業は、自社の定期健康診断と公的健診の関係や対象者の範囲について、今後の案内を確認しておきたい。",
+    "src": {
+     "t": "VietnamPlus（VNA）「89.3 million people receive regular health check-ups, screening」",
+     "url": "https://en.vietnamplus.vn/893-million-people-receive-regular-health-check-ups-screening-post357161.vnp",
+     "d": "2026-12-14"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ダナンで半導体先端パッケージング研究所の第1期が開所",
+    "summary": "ダナン市で15日、半導体の先端パッケージングを手がける「VSAP Lab」の第1期が開所した。総投資額は1.8兆ドン（約6,910万ドル）、設計能力は年1,000万個で、研究開発と試作生産を担う。VnExpressによると、第1期の能力は年300万個（要確認）で、2027年からの第2期で2.5D・3D実装の基盤技術に取り組む。",
+    "impact": "車載向けなどで受注が始まっており、国内で試作・パッケージングを委託する選択肢が広がる可能性がある。半導体・電子部品・製造装置の関連企業は、対応できる工程、品質認証、量産工場の計画に注目したい。",
+    "src": {
+     "t": "VietnamPlus（VNA）「PM attends inauguration of first phase of advanced semiconductor packaging lab in Da Nang」",
+     "url": "https://en.vietnamplus.vn/pm-attends-inauguration-of-first-phase-of-advanced-semiconductor-packaging-lab-in-da-nang-post357211.vnp",
+     "d": "2026-12-15"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-15",
   "date": "2026-12-15",
   "items": [
