@@ -1,5 +1,135 @@
 [
  {
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "tag": "金融（為替・ドン相場）",
+  "title": "「中心レート過去最高」はドン安か：実勢は年初比0.3%のドン高、円は3.8%安",
+  "hook": {
+   "value": "2万5,717ドン",
+   "label": "1ドルの中心レート、過去最高（国家銀行・2026年12月17日）"
+  },
+  "summary": "ベトナム国家銀行が示す対ドルの中心レートが12月17日に1ドル＝2万5,717ドンとなり、過去最高を更新した。数字の上ではドンの最安値だが、銀行が実際にドルを売る値段は2025年末よりわずかに安く、ドンは0.3%高い。同じ期間に円は3.8%、タイバーツは7.8%、インドネシアルピアは9.6%、ドルに対して下がっている。",
+  "facts": [
+   "中心レートは2026年12月17日に1ドル＝2万5,717ドンで過去最高。2025年末の2万5,121ドンから596ドン、2.37%上がった（ベトナム国家銀行・2026年）。翌18日も2万5,725ドンに上がったと報じられた（Thời báo Ngân hàng・2026年、要確認）。",
+   "銀行は中心レートの上下5%の範囲で取引する。12月17日の範囲は2万4,431〜2万7,002ドンだった（ベトナム国家銀行・2026年）。",
+   "ベトコムバンクのドル売値は、2025年末の2万6,377ドンに対し、2026年12月17日は2万6,300ドンだった（同行・2025〜2026年）。",
+   "銀行のドル売値は11月26日の2万6,010ドンから12月3日の2万6,490ドンまで、1週間で1.8%動いた（ベトナム通信社ほか・2026年）。",
+   "主要通貨に対するドルの強さを示すドル指数は、年初から約7.5%上がり、2025年3月以来の高さにある（ベトナム通信社、Znews・2026年12月）。",
+   "円は東京市場の午後5時時点で、2025年12月30日の1ドル＝155円97銭から2026年12月17日の162円16銭へ下がった（日本銀行の為替市況、時事通信・みんかぶ報道・2025〜2026年）。"
+  ],
+  "compare": {
+   "title": "対ドルでの通貨の値動き（2025年末→2026年12月17日）",
+   "unit": "%",
+   "labels": [
+    "ベトナム",
+    "日本",
+    "マレーシア",
+    "タイ",
+    "フィリピン",
+    "インドネシア"
+   ],
+   "values": [
+    0.3,
+    -3.8,
+    -2.9,
+    -7.8,
+    -8.4,
+    -9.6
+   ],
+   "note": "プラスは自国通貨高、マイナスは自国通貨安。1通貨単位で買えるドルの変化率を編集部が計算。ベトナムはベトコムバンクのドル売値（中心レートで計算すると−2.3%）、ほかは各市場の終値・夕方の値。2025年末は各市場の最終取引日（日本・タイは12月30日、フィリピンは12月29日）。",
+   "src": "ベトナム国家銀行、ベトコムバンク、日本銀行ほか各市場の公表値（報道経由）"
+  },
+  "view": [
+   "ニュースの「過去最高」は、国家銀行が毎営業日に示す基準値の話だ。企業や個人が銀行の窓口で払う値段ではない。実際の取引値は、この基準値の上下5%の中で決まる。2025年末のベトコムバンクの売値2万6,377ドンは、当時の中心レート2万5,121ドンに5%を足した上限とほぼ同じで、実勢が天井に張り付いていた。今は上限まで約700ドンの余裕がある。",
+   "つまり2025年末と今を比べると、実勢はほぼ同じ位置にあり、基準値のほうが実勢に近づいた。中心レートと銀行売値の差は、年末の1,256ドンから583ドンへ半分以下に縮んでいる（編集部試算）。中心レートの上昇だけを見て「ドンの価値が急に落ちた」と読むと、方向を取り違える。",
+   "円を基準にすると見え方はさらに変わる。ドル経由で計算すると、1円は2025年末の約169ドンから約162ドンへ、4.1%減った（編集部試算）。日本から円を送る側にとって、今年の負担増の原因はドン安ではなく円安である。一方で、年間の変化が小さいことと、値動きが穏やかなことは別だ。11月末からの1週間だけで1.8%動いており、決済日が数日違うだけで支払額は変わる。"
+  ],
+  "counter": "起点を変えれば結論も変わる。2025年はドンがドルに対して3%台下がっており、2年で見ればドン安の流れは続いているという見方ができる。2025年末は実勢が上限に張り付いた特別な時期で、そこと比べるから今年が安定して見えるという指摘も成り立つ。先行きも割れており、MBS証券は2026年末を2万6,400〜2万6,600ドン、SHS証券は2027年に約3%のドン安を予測している。",
+  "impact": "2027年の予算レートは、中心レートではなく取引銀行の売値と買値を基準に置き、ドルと円を分けて考えたい。円で送金して現地費用を払う会社や、円建て給与の駐在員には、ドル・ドンよりもドル・円の動きが効く。ドル建ての輸入代金や借り入れがある会社は、年間の変化率ではなく、1週間で約2%動く場面を想定して資金の余裕を見ておくと安全だ。投資家は、ドン建て資産の成績を見るときに、自国通貨に換算した損益を別に確かめたい。なお日本銀行は12月18日に政策金利を1.5%へ引き上げており、ここでの円の値は決定前日のものである。",
+  "sources": [
+   {
+    "t": "VnExpress「Tỷ giá trung tâm lên cao kỷ lục」",
+    "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "VietnamPlus「Tỷ giá USD/VND cuối năm 2026 chịu sức ép, 2027 nhiều thách thức」",
+    "url": "https://www.vietnamplus.vn/ty-gia-cuoi-nam-va-nam-2027-ap-luc-gia-tang-du-dia-dieu-hanh-thu-hep-post1155163.vnp",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "Thời báo Ngân hàng「VND giữ ổn định tương đối trước áp lực tỷ giá」",
+    "url": "https://thoibaonganhang.vn/vnd-giu-on-dinh-tuong-doi-truoc-ap-luc-ty-gia-192358.html",
+    "d": "2026-12-18"
+   },
+   {
+    "t": "Znews「Tỷ giá trung tâm USD/VND cao kỷ lục」",
+    "url": "https://znews.vn/ty-gia-trung-tam-usdvnd-cao-ky-luc-post1704065.html",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "VnBusiness「Tỷ giá có một năm 2025 'vượt sóng'」（2025年末の値）",
+    "url": "https://vnbusiness.vn/tien-te/ty-gia-co-mot-nam-2025-vuot-song-va-ky-vong-on-dinh-trong-nam-2026-1111911.html",
+    "d": "2025-12-31"
+   },
+   {
+    "t": "みんかぶ「日銀為替市況 午後5時時点、162円16～17銭のドル高・円安」",
+    "url": "https://s.minkabu.jp/news/4687392",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "時事通信（エキサイトニュース）「円相場、155円97～98銭＝30日午後5時現在」",
+    "url": "https://www.excite.co.jp/news/article/Jiji_3682660/",
+    "d": "2025-12-30"
+   },
+   {
+    "t": "RYT9「ภาวะตลาดเงินบาท: ปิด 34.06」（タイバーツ）",
+    "url": "https://www.ryt9.com/s/iq/12863646",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "カシコン・リサーチ（タイバーツの2025年末値）",
+    "url": "https://www.kasikornresearch.com/th/analysis/k-social-media/Pages/FB-EX-ST-30-12-2025.aspx",
+    "d": "2025-12-30"
+   },
+   {
+    "t": "Kontan「Rupiah Ditutup Melemah 0,24% ke Rp 18.448」（ルピア）",
+    "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-melemah-024-ke-rp-18448-per-dolar-as-kamis-1712",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "Antara「Rupiah ditutup menguat 91 poin pada Rabu sore」（ルピアの2025年末値）",
+    "url": "https://jogja.antaranews.com/berita/792181/rupiah-ditutup-menguat-91-poin-pada-rabu-sore",
+    "d": "2026-01-01"
+   },
+   {
+    "t": "GMA News「Peso slides back to P64:$1 level」（ペソ）",
+    "url": "https://www.gmanetwork.com/news/money/economy/1012978/peso-slides-back-to-p64-1-level/story/",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "GMA News「Philippine stocks, peso end 2025 lower」（ペソの2025年末値）",
+    "url": "https://www.gmanetwork.com/news/money/companies/971074/philippine-stocks-peso-end-2025-lower-amid-thin-trading/story",
+    "d": "2025-12-29"
+   },
+   {
+    "t": "Free Malaysia Today「Ringgit weakens against US dollar」（リンギ）",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/17/ringgit-weakens-against-us-dollar-amid-hawkish-fed-outlook",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "The Star「Ringgit retreats on profit-taking」（リンギの2025年末値）",
+    "url": "https://www.thestar.com.my/business/business-news/2025/12/31/ringgit-retreats-on-profit-taking-but-rounds-off-2025-on-high-note-vs-greenback",
+    "d": "2025-12-31"
+   },
+   {
+    "t": "日本経済新聞「日銀、政策金利1.5%に引き上げ決定」",
+    "url": "https://www.nikkei.com/article/DGXZQOUB180VI0Y6A211C2000000/",
+    "d": "2026-12-18"
+   }
+  ]
+ },
+ {
   "id": "2026-12-16",
   "date": "2026-12-16",
   "tag": "金融（不良債権）",
