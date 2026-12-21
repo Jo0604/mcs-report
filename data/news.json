@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "items": [
+   {
+    "p": "P",
+    "title": "休眠企業の税滞納免除、税務当局が照会機能を公開",
+    "summary": "税務局は、国会決議63/2026/QH16に基づく営業許可税（lệ phí môn bài）の滞納と延滞金の免除結果を、ウェブサイトで照会できるようにした。対象は2026年10月23日時点で「03（事業停止・税コード未閉鎖）」「06（登録住所で活動なし）」の状態にある納税者で、約250万件にのぼる。営業許可税分は税務当局のデータで処理され、申請は不要。延滞金の免除は元本の完納と税コードの回復・閉鎖の申請が条件で、書類の受付期限は2028年6月30日。",
+    "impact": "休眠中や清算中の子会社・関連会社がある場合は、税コードで照会して免除の有無と残る債務を確認しておきたい。延滞金の扱いは個別の状況で変わるため、税務顧問への確認が必要な点となる。",
+    "src": {
+     "t": "Dân trí「Cục Thuế nêu cách tra cứu kết quả xóa nợ theo mã số thuế」",
+     "url": "https://dantri.com.vn/kinh-doanh/cuc-thue-neu-cach-tra-cuu-ket-qua-xoa-no-theo-ma-so-thue-20261221141515748.htm",
+     "d": "2026-12-21"
+    }
+   },
+   {
+    "p": "P",
+    "title": "越首相、訪越中の王滬寧氏に農水産品の輸出円滑化を提案",
+    "summary": "レー・ミン・フン首相は12月21日、訪越中の王滬寧・中国人民政治協商会議主席と会見し、よりバランスのとれた貿易、農水産品輸出の円滑化（検査・検疫結果の相互承認を含む）、両国を結ぶ標準軌鉄道の整備加速、スマート国境ゲートの早期運用などを提案した。王氏は、ベトナム産農産物の輸入拡大と中国企業の対越投資の奨励に前向きな姿勢を示した。",
+    "impact": "中国向けの農水産品輸出や、陸路の国境物流を使う企業にとっては、検疫手続きや国境ゲートの運用改善が今後具体化するかが注目点。実際の制度変更は個別の合意や発表を確認したい。",
+    "src": {
+     "t": "VietnamPlus（TTXVN）「PM proposes stronger Vietnam-China cooperation in trade, defence, security」",
+     "url": "https://en.vietnamplus.vn/pm-proposes-stronger-vietnam-china-cooperation-in-trade-defence-security-post357583.vnp",
+     "d": "2026-12-21"
+    }
+   },
+   {
+    "p": "E",
+    "title": "HNX上場299銘柄、23日が最終売買　28日からHoSEで取引",
+    "summary": "ハノイ証券取引所（HNX）に上場する299銘柄は12月23日が同所での最終売買日となり、24日と25日はデータ移行のため売買を停止する。28日からホーチミン証券取引所（HoSE）で取引が始まり、HoSEの上場銘柄は約703に増える。28日の基準価格は23日のHNX終値で、初日は100株単位の競争売買（khớp lệnh）のみ（1注文50万株まで）とされる。",
+    "impact": "HNX銘柄を保有・取引している投資家は、未約定や条件付きの注文が引き継がれない可能性があるため、28日までに証券会社で注文と残高を確認しておきたい。停止期間中も信用取引の金利はかかる点に注意。",
+    "src": {
+     "t": "Index.vn「299 cổ phiếu HNX còn 3 phiên giao dịch trước khi chuyển sang HoSE」",
+     "url": "https://index.vn/tin-tuc/299-co-phieu-hnx-con-3-phien-giao-dich-truoc-khi-chuyen-sang-ho-se",
+     "d": "2026-12-21"
+    }
+   },
+   {
+    "p": "S",
+    "title": "地域別最低賃金は1月から平均7.8％上昇、改正社保法は3月施行",
+    "summary": "ニャンザン紙の年間総括によると、地域別最低賃金は2027年1月1日から平均7.8％引き上げられる。国会が11月21日に可決した改正社会保険法は2027年3月1日に施行される。2026年の企業の平均賃金は月1,085万ドン（前年比12％増）と推計され、日本との社会保障協定の交渉は継続中としている。",
+    "impact": "1月からの給与改定と社会保険料の算定基礎の見直しを、年内に給与システムへ反映しておきたい。改正社保法の細則の公表と、日越社会保障協定の交渉の進み具合に注目。",
+    "src": {
+     "t": "ニャンザン電子版「Nỗ lực cải cách chính sách tiền lương và bảo hiểm xã hội trong năm 2026」",
+     "url": "https://nhandan.vn/no-luc-cai-cach-chinh-sach-tien-luong-va-bao-hiem-xa-hoi-trong-nam-2026-post1011926.html",
+     "d": "2026-12-21"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ホアラックでAI研究・データセンター複合施設が着工、約7.6兆ドン",
+    "summary": "ハノイ市のホアラック・ハイテクパークで12月21日、G-GroupによるAI研究・データセンター複合施設「G-Campus」が着工した。総投資額は約7兆6,000億ドン（約2億9,600万ドル）、敷地は3万8,000平方メートル超。オマーンのOmantel傘下OTECHが協力し、Tier IIIのデータセンターはIT容量20MWで始め、30MWまで拡張できる。",
+    "impact": "ハノイ近郊でデータセンターの供給が増えれば、国内でのクラウド・サーバー設置の選択肢が広がる可能性がある。完成時期はまだ示されておらず、稼働時期の発表に注目したい。",
+    "src": {
+     "t": "VietnamPlus（TTXVN）「Hanoi breaks ground on AI research and data centre complex」",
+     "url": "https://en.vietnamplus.vn/hanoi-breaks-ground-on-ai-research-and-data-centre-complex-post357576.vnp",
+     "d": "2026-12-21"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-21",
   "date": "2026-12-21",
   "items": [
