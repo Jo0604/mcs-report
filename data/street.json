@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "items": [
+   {
+    "cat": "事件・取り締まり",
+    "title": "国際手配の外国人、出国時の国境ゲートで拘束",
+    "body": "2026年12月中旬、ラオス国境に近いクアンチ省のラオバオ国際国境ゲートで、インターポールの国際手配（レッドノーティス）の対象となっていたフランス国籍の男性が拘束された。ベトナム移民局は12月1日に手配情報を国内の照合システムへ登録しており、出国手続きの際に検知された。身柄はクアンチ省警察に引き渡された。",
+    "point": "出入国審査で手配情報が照合される仕組みが機能した事例。記事には罪名の詳細が出ていないため、推測を交えず事実だけ押さえておくのが無難。",
+    "src": {
+     "t": "VnExpress International「Frenchman wanted by Interpol arrested at Vietnam border gate」",
+     "url": "https://e.vnexpress.net/news/news/crime/frenchman-wanted-by-interpol-arrested-at-vietnam-border-gate-5157068.html",
+     "d": "2026-12-16"
+    }
+   },
+   {
+    "cat": "事件・取り締まり",
+    "title": "偽ブランド摘発、11か月で9,390件・罰金1,250億ドン",
+    "body": "ベトナム商工省の市場監視機関は、2026年1〜11月の知的財産権侵害（偽物など）の案件を9,390件把握し、罰金は1,250億ドン超（約480万ドル）になったと明らかにした。電子商取引の違反も824件確認されている（要確認）。中国の市場監督当局との会合で示された数字。",
+    "point": "年末の買い物でブランド品や時計を路上・非正規店で買うと偽物をつかまされるリスクが高い。購入先は正規店に絞り、相場より極端に安いものは避けたい。",
+    "src": {
+     "t": "VietnamPlus「Vietnam, China share experience in combating counterfeits」",
+     "url": "https://en.vietnamplus.vn/vietnam-china-share-experience-in-combating-counterfeits-post356451.vnp",
+     "d": "2026-12-02"
+    }
+   },
+   {
+    "cat": "芸能・有名人",
+    "title": "アベンジャーズの前売り、ベトナムで過去最高に",
+    "body": "ベトナムでの前売り券販売は2026年12月13日時点で200億ドン超（約76.7万ドル）に達し、同国のアベンジャーズ作品として過去最高になった（要確認）。上映は12月17日夜から始まる。一方、国産映画『Trại giam hạnh phúc（英題 The Happiest Cell）』は11月20日公開で、同日時点の興行収入が3,000億ドン（約1,150万ドル）と、今年の国内映画で3番目の規模になっている（要確認）。",
+    "point": "年末年始は映画館が混みやすく、雑談のネタにも向く話題。海外大作と並んで国産映画が健闘している点は、現地の映画事情として話しやすい。",
+    "src": {
+     "t": "Vietnamnet「Vietnamese box office hit earns $11.5 million ahead of Avengers release」",
+     "url": "https://vietnamnet.vn/en/vietnamese-box-office-hit-earns-11-5-million-ahead-of-avengers-release-2585038.html",
+     "d": "2026-12-14"
+    }
+   },
+   {
+    "cat": "暮らし",
+    "title": "ガソリン上限、12月17日改定でRON95は18,044ドン",
+    "body": "ベトナム商工省は2026年12月17日付の通知で、ガソリンと軽油の上限価格を公表した。RON95（E10）は1リットル18,044ドン以下、ディーゼル（0.05S）は同22,188ドン以下。報道では12月3日・10日・17日と、ガソリン価格は木曜日ごとに見直されている。",
+    "point": "社用車やバイクの燃料代を見積もる際の目安になる。価格は週単位で動くため、精算や予算の計算には直近の通知を確認したい。",
+    "src": {
+     "t": "商工省（MOIT）公表の価格通知（2026年12月17日付）",
+     "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/cong-van-ve-viec-thong-bao-dieu-hanh-gia-ban-xang-dau-ngay-17-12-2026.html",
+     "d": "2026-12-17"
+    }
+   },
+   {
+    "cat": "旅行・おでかけ",
+    "title": "クリスマスイブは夜の大混雑、25日は通常の平日",
+    "body": "ホーチミンではノートルダム大聖堂（ドンコイ通り）周辺やグエンフエ通りに24日夜、人が集まる。ハノイでもホアンキエム湖周辺や聖ヨセフ大聖堂前の広場が混雑しやすい。旅行ガイドによると、この時期のホテル料金は20〜50%上がることがあり、25日は祝日ではない。",
+    "point": "24日夜の移動や外出は混雑を見込んで早めに動くと楽。25日は祝日ではないので、取引先とのアポは通常どおり入る可能性が高い。",
+    "src": {
+     "t": "VietnamTourism「Christmas in Vietnam 2026: where to celebrate」（ガイド記事・更新日）",
+     "url": "https://www.vietnamtourism.com/en/christmas-in-vietnam-2026-where-to-celebrate-from-saigon-s-cathedral-to-phat-diem",
+     "d": "2026-09-25"
+    }
+   },
+   {
+    "cat": "日本とベトナム",
+    "title": "在日ベトナム人の行事、日本語スピーチに数百件応募",
+    "body": "在日ベトナム大使館は2026年11月29日、ベトナム文化の日（11月24日）などを記念する交流行事を開き、250人超が集まった。在日ベトナム人向けの日本語スピーチコンテストには数百件の応募があり、決勝には13人が進んだ。大使は在日ベトナム人の地域への貢献を評価した。",
+    "point": "在日ベトナム人が日本語で活動する広がりを示す例。現地スタッフや取引先との雑談で、ベトナム文化の日本での広がりを話題にすると喜ばれやすい。",
+    "src": {
+     "t": "VOV English「Vietnamese Embassy in Japan turns community day into integration push」",
+     "url": "https://english.vov.vn/en/culture/vietnamese-embassy-in-japan-turns-community-day-into-integration-push-post1354626.vov",
+     "d": "2026-12-01"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-17",
   "date": "2026-12-17",
   "items": [
