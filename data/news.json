@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "items": [
+   {
+    "p": "P",
+    "title": "商取引・偽造品・消費者保護の罰則政令444号、2月施行",
+    "summary": "政府は、商取引、偽造品・禁制品、消費者保護分野の行政違反の罰則を定める政令444/2026/NĐ-CPを公布した。罰金の上限は商取引分野で個人1億ドン・組織2億ドン、偽造品・禁制品・消費者保護分野で個人2億ドン・組織4億ドン。食品・医薬品・化粧品・医療機器などの偽造品では罰金が倍になる。施行は2027年2月1日（一部条項は3月1日）。",
+    "impact": "小売・EC・食品・化粧品などを扱う企業は、施行日までに原産地表示や仕入れ書類の管理体制を見直しておきたい。条項ごとの罰則の詳細は政令の原文で確かめ、必要なら専門家に確認したい。",
+    "src": {
+     "t": "政府ポータル（Báo Chính phủ）「Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 22/12/2026」",
+     "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-22-12-2026-102261222173130521.htm",
+     "d": "2026-12-22"
+    }
+   },
+   {
+    "p": "S",
+    "title": "改正労働法典の施行計画を承認、細則は2月中旬までに",
+    "summary": "首相は、労働法典・雇用法など5法を改正する法律52/2026/QH16の施行計画（決定2559/QĐ-TTg）を承認した。改正法の施行は2027年3月1日。労働条件や雇用サービスに関する政令、国家賃金評議会に関する決定の案は2027年2月15日までに政府へ提出され、労働契約に関する通達は2026年12月中に作られる予定。",
+    "impact": "現地法人の就業規則や労働契約書の見直しが必要になる可能性がある。細則の公表時期と内容に注目し、3月1日の施行に向けて人事・労務の担当者や専門家と確認を進めたい。",
+    "src": {
+     "t": "政府ポータル（Báo Chính phủ）「Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 22/12/2026」",
+     "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-22-12-2026-102261222173130521.htm",
+     "d": "2026-12-22"
+    }
+   },
+   {
+    "p": "E",
+    "title": "ハノイ・チャンティエン通りの店舗賃料、前年比7%上昇",
+    "summary": "Cushman & Wakefieldの調査（2026年第3四半期時点）によると、主要商業通りの店舗賃料はホーチミン市ドンコイ通りが月1㎡あたり330ドル、ハノイのチャンティエン通りが300ドルだった。前年比の上昇率はチャンティエン7%、ドンコイ6%で、世界平均の3%を上回った。ドンコイ通りの賃料はバンコク中心部の約3倍にあたる。",
+    "impact": "ハノイ・ホーチミン市の中心部で店舗出店を検討する小売・飲食企業は、賃料の上昇を見込んだ収支計画が必要になる。Knight Frankは、ホーチミン市の高級商業施設の供給不足が2027年まで続くとみている。",
+    "src": {
+     "t": "Tuổi Trẻ News「Retail rents on central Ho Chi Minh City street nearly triple those in central Bangkok」",
+     "url": "https://news.tuoitre.vn/retail-rents-on-central-ho-chi-minh-city-street-nearly-triple-those-in-central-bangkok-103261222205303689.htm",
+     "d": "2026-12-22"
+    }
+   },
+   {
+    "p": "E",
+    "title": "越のデジタル経済、2026年は490億ドルの見通し",
+    "summary": "Google・Temasek・Bainの「e-Conomy SEA 2026」によると、ベトナムのデジタル経済の流通総額（GMV）は2026年に490億ドル（前年比20%増）となる見込み。うちEコマースは320億ドル（22%増）で約65%を占める。2026年1〜10月のEコマース関連の税収は241兆ドン（前年比42%増）だった。",
+    "impact": "EC市場は拡大を続けているが、手数料や広告費の上昇で販売者の利益は圧迫されている。電子商取引法と政令248/2026/NĐ-CP（2026年7月施行）のもとでの税務・表示の対応を確認しておきたい。",
+    "src": {
+     "t": "VietnamPlus（TTXVN）「Vietnam's e-commerce market shifts towards quality-driven growth」",
+     "url": "https://en.vietnamplus.vn/vietnams-e-commerce-market-shifts-towards-quality-driven-growth-post357644.vnp",
+     "d": "2026-12-22"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ダナン市、半導体・AIに5年で約8,790億ドンの支援予算",
+    "summary": "ダナン市人民評議会は、2027〜2031年に半導体とAIの分野へ約8,790億ドン（約3,450万ドル）を支援する決議を可決した。内訳は開発投資6,500億ドン、経常支出2,290億ドン。デジタル技術・半導体・AIデータセンターの事業には、工場・インフラの建設費と新規設備購入費の20%を、事業ごとの上限の範囲で補助する。",
+    "impact": "半導体設計や電子部品の供給で中部への進出を検討する企業には、補助の対象条件と申請手続きが注目点。細則の公表を確認したい。",
+    "src": {
+     "t": "VnEconomy「Da Nang plans $34.5 million budget for semiconductors and AI」",
+     "url": "https://en.vneconomy.vn/da-nang-plans-345-million-budget-for-semiconductors-and-ai.htm",
+     "d": "2026-12-21"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ホーチミン市、EV転換支援の決議案で意見募集",
+    "summary": "ホーチミン市建設局は、ガソリン車から電気自動車への転換を支援する決議案を公表し、意見募集を始めた。2027〜2030年の総予算は18兆2,800億ドン。一般世帯のバイク転換に177万ドン、配車・配達用二輪に500万ドン、タクシー（8人乗り未満）に1,400万ドンなどを一度だけ支援する。ハイブリッド車は対象外。充電ステーション事業者には5年間の土地賃料免除なども盛り込んだ。",
+    "impact": "市人民評議会での可決前の案のため、内容は変わる可能性がある。社用車や物流車両のEV化、充電設備への投資を考える企業は、最終決議の内容に注目したい。",
+    "src": {
+     "t": "Tuổi Trẻ News「Ho Chi Minh City proposes up to $9,600 in financial support for switch to electric vehicles」",
+     "url": "https://news.tuoitre.vn/ho-chi-minh-city-proposes-up-to-9600-in-financial-support-for-switch-to-electric-vehicles-103261222190430703.htm",
+     "d": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-22",
   "date": "2026-12-22",
   "items": [
