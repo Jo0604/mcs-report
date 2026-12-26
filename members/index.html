@@ -163,7 +163,7 @@ header.site{position:relative}
 body::before{content:"";display:block;height:4px;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));background:linear-gradient(90deg,#DA251D 0 70%,#FFDD00 70% 74%,#DA251D 74%)}
 .eyebrow .non{width:20px;height:13px;vertical-align:-1px;margin-right:6px;color:var(--gold)}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px;align-items:center}
-.hero-art{width:100%;height:auto;display:block}
+.hero-art{width:100%;height:auto;display:block;border-radius:8px}
 @media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero-art{max-width:300px;margin-inline:auto}}
 .ornament{display:flex;align-items:center;gap:10px;margin-top:56px;color:#D9708A}
 .ornament span{flex:1;height:1px;background:var(--line)}
@@ -175,7 +175,7 @@ footer.site{margin-top:14px !important}
 .st-item{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:14px 0;border-top:1px dashed var(--line)}
 .st-item>div>.st-cat{display:inline-block;margin-bottom:4px}
 .st-fig{margin:0}
-.st-fig img,.st-fig svg{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:var(--gold-soft)}
+.st-fig img,.st-fig svg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:var(--gold-soft)}
 .st-fig figcaption{font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.4}
 @media (max-width:560px){.st-item{grid-template-columns:1fr}.st-fig{max-width:260px}}
 .st-item:first-of-type{border-top:none}
@@ -271,16 +271,7 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
       <div class="eyebrow"><svg class="non" aria-hidden="true"><use href="#i-non"/></svg>VIETNAM REPORT</div>
       <h1>成長率の高さだけでは、ベトナムは分からない。</h1>
       <p class="sub">公開データの集計はAIが毎月自動で行い、ハノイ在住の編集長が現地取材と批判的な視点を加えます。駐在員・進出検討企業の方が、社内報告にそのまま使えるよう、出典付きでコピーできます。</p></div>
-      <svg class="hero-art" viewBox="0 0 360 220" role="img" aria-label="ハロン湾の奇岩とノンラー、蓮の花のイラスト">
-        <circle cx="282" cy="62" r="30" fill="var(--gold-soft)"/>
-        <g fill="var(--land-vn)"><path d="M18 178 C26 120 46 92 60 90 C76 92 84 130 88 178Z"/><path d="M70 178 C80 110 104 72 122 74 C140 78 146 130 150 178Z"/><path d="M196 178 C204 132 222 112 236 114 C250 118 256 150 258 178Z"/><path d="M286 178 C292 146 306 132 318 134 C330 138 334 160 336 178Z"/></g>
-        <g stroke="var(--navy)" stroke-width="1.4" fill="none" opacity=".35" stroke-linecap="round"><path d="M10 186 Q40 180 70 186 T130 186 T190 186 T250 186 T310 186 T350 186"/><path d="M30 198 Q60 192 90 198 T150 198 T210 198 T270 198 T330 198"/></g>
-        <path d="M140 172 L222 172 L210 182 L152 182Z" fill="var(--navy)" opacity=".75"/><path d="M181 172 L181 128 L210 166Z" fill="var(--gold)" opacity=".85"/>
-        <use href="#i-non" x="150" y="112" width="34" height="22" style="color:var(--gold)"/>
-        <use href="#i-lotus" x="262" y="182" width="44" height="31" style="color:#D9708A"/>
-        <use href="#i-lotus" x="40" y="186" width="30" height="21" style="color:#D9708A"/>
-        <use href="#i-flag" x="300" y="26" width="30" height="20"/><path d="M300 26 L300 60" stroke="var(--muted)" stroke-width="1.2"/>
-      </svg></div>
+      <img class="hero-art" src="/assets/photo/hero.jpg" width="596" height="335" alt="朝のハノイ旧市街の通り（イメージ）"></div>
       <div class="grid" style="margin-top:22px" id="homeCards"></div>
       <section class="block"><div class="bhead"><h2 class="sec">最新の更新<span class="daily" id="lastUpd"></span></h2></div><div id="homeToday"></div></section>
       <section class="block"><div class="bhead"><h2 class="sec">最新号</h2></div><div id="homeLatest"></div></section>
@@ -436,7 +427,7 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
           <label><span>ご希望の時期</span><input name="when" placeholder="例：2026年12月上旬／未定"></label>
           <label><span>人数（視察の場合）</span><input name="pax" inputmode="numeric" placeholder="例：3名"></label>
         </div>
-        <label><span class="req">ご相談内容</span><textarea name="msg" required placeholder="例：工業団地と日系企業2社の視察を2日間で。通訳と車両の手配もお願いしたい。"></textarea></label>
+        <label><span class="req" id="msgLabel">ご相談内容</span><textarea name="msg" required placeholder="例：工業団地と日系企業2社の視察を2日間で。通訳と車両の手配もお願いしたい。"></textarea></label>
         <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="notice" style="margin-top:0">当社（合同会社MCS-JAPAN／NIKOMIX VIETNAM CO., LTD.）は法律事務所・会計事務所・税理士事務所ではなく、法律・税務・会計に関する助言は行っておりません。ご希望の場合は、提携する法律事務所・会計事務所等をご紹介します。</div>
         <label class="agree"><input type="checkbox" name="agree" required><span>いただいた情報は、このご相談へのご連絡と会員サービスのご案内にのみ使用し、第三者に提供しません。</span></label>
@@ -461,7 +452,7 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
 /* ============ 設定 ============ */
 const SITE_URL = "https://mcs-report.com";
 const SITE = {"member": true, "features": {"news": true, "community": false}, "issues": "/members/data/issues.json", "docs": "/members/data/docs.json"};   // member: 会員ページか / features: 表示を止める機能（false で非表示）
-const ENDPOINT = "https://script.google.com/a/macros/nikomix.vn/s/AKfycbwKm_YZtDMmOqgEQxLWMs6XU0ub1tfgy2dSsGo9SjISIquaJicb_LWqoFf_KcyJ1Tw-LQ/exec";       // 受付窓口（GASのWebアプリURL）。相談・投稿・いいねがここに届く
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbwKm_YZtDMmOqgEQxLWMs6XU0ub1tfgy2dSsGo9SjISIquaJicb_LWqoFf_KcyJ1Tw-LQ/exec";       // 受付窓口（GASのWebアプリURL）。相談・投稿・いいねがここに届く
 
 /* ============ データ ============ */
 let ISSUES = [];   // /data/ のJSONから読み込む
@@ -790,18 +781,13 @@ if(document.querySelector("#pestCats")) $("#pestCats").addEventListener("click",
 
 /* ============ 三面記事（火・木） ============ */
 /* ジャンル別のイメージイラスト（写真が無い記事に表示） */
-const ST_ART={
- "事件・取り締まり":`<rect width="300" height="200" fill="#1F2E4A"/><circle cx="110" cy="60" r="30" fill="#DA251D" opacity=".85"/><circle cx="190" cy="60" r="30" fill="#2F6FD6" opacity=".85"/><rect x="120" y="70" width="60" height="26" rx="6" fill="#E9EEF5"/><path d="M150 108 l42 14 v28 c0 22-20 34-42 42 c-22-8-42-20-42-42 v-28z" fill="#C9A227"/><path d="M150 132 l6 12 13 2 -10 9 3 13 -12-7 -12 7 3-13 -10-9 13-2z" fill="#1F2E4A"/>`,
- "芸能・有名人":`<rect width="300" height="200" fill="#2A1E3F"/><g fill="#F2C94C"><path d="M60 40l4 9 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z"/><path d="M240 60l3 7 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z"/><path d="M220 150l3 6 7 1-5 4 2 7-7-4-6 4 2-7-5-4 7-1z"/></g><ellipse cx="150" cy="70" rx="26" ry="30" fill="#C9C9D6"/><g stroke="#8E8EA6" stroke-width="2"><path d="M128 62h44M126 74h48M130 86h40"/></g><rect x="143" y="98" width="14" height="60" rx="5" fill="#555570"/><path d="M110 178h80" stroke="#555570" stroke-width="8" stroke-linecap="round"/>`,
- "トレンド":`<rect width="300" height="200" fill="#F6EBDD"/><path d="M95 95h80l-8 70h-64z" fill="#7A4A2A"/><path d="M175 110c22 0 22 30 0 30" stroke="#7A4A2A" stroke-width="8" fill="none"/><rect x="105" y="70" width="60" height="22" rx="3" fill="#B9B9B9"/><path d="M118 70v-14h34v14" fill="#9C9C9C"/><path d="M110 98h60" stroke="#F2E1C8" stroke-width="6"/><path d="M205 150l25-35 20 18 25-45" stroke="#DA251D" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 82l13 6-2-14z" fill="#DA251D"/>`,
- "旅行・おでかけ":`<rect width="300" height="200" fill="#DDEBF3"/><circle cx="235" cy="50" r="22" fill="#F6D88A"/><g fill="#8FAE9E"><path d="M20 160c8-60 26-90 40-92 16 2 24 44 28 92z"/><path d="M80 160c10-70 32-108 50-106 18 4 24 56 28 106z"/><path d="M190 160c8-46 26-66 40-64 14 4 20 36 22 64z"/></g><path d="M0 162h300v38H0z" fill="#9CC3D8"/><path d="M120 156h70l-10 12h-50z" fill="#1F2E4A"/><path d="M155 156v-40l26 36z" fill="#C9A227"/>`,
- "日本とベトナム":`<rect width="300" height="200" fill="#F7F3EA"/><rect x="40" y="55" width="100" height="70" rx="6" fill="#fff" stroke="#DDD"/><circle cx="90" cy="90" r="20" fill="#BC002D"/><rect x="160" y="55" width="100" height="70" rx="6" fill="#DA251D"/><path d="M210 70l6 14 15 1-12 9 4 15-13-8-13 8 4-15-12-9 15-1z" fill="#FFCD00"/><path d="M110 150c20 20 60 20 80 0" stroke="#C9A227" stroke-width="6" fill="none" stroke-linecap="round"/>`,
- "暮らし":`<rect width="300" height="200" fill="#EAF1E4"/><circle cx="240" cy="45" r="18" fill="#F6D88A"/><path d="M70 100l60-45 60 45v65H70z" fill="#E8C9A0"/><path d="M60 104l70-55 70 55" stroke="#9A5B3A" stroke-width="8" fill="none" stroke-linejoin="round"/><rect x="115" y="120" width="30" height="45" fill="#9A5B3A"/><ellipse cx="225" cy="120" rx="14" ry="18" fill="#DA251D"/><path d="M225 102v-12M225 138v10" stroke="#C9A227" stroke-width="3"/><path d="M0 165h300v35H0z" fill="#B9C9A8"/>`
+const ST_ART={   // ジャンル別のイメージ写真（実際の事件・人物の写真ではない）
+ "事件・取り締まり":"crime","芸能・有名人":"show","トレンド":"trend","旅行・おでかけ":"travel","日本とベトナム":"japan","暮らし":"life"
 };
 function stFig(i){
   if(i.img&&i.img.src) return `<figure class="st-fig"><img src="${esc(i.img.src)}" alt="${esc(i.img.alt||i.title)}" loading="lazy"><figcaption>写真：${i.img.credit_url?`<a href="${esc(i.img.credit_url)}" target="_blank" rel="noopener">${esc(i.img.credit||"出典")}</a>`:esc(i.img.credit||"")}</figcaption></figure>`;
   const a=ST_ART[i.cat]||ST_ART["暮らし"];
-  return `<figure class="st-fig"><svg viewBox="0 0 300 200" role="img" aria-label="${esc(i.cat)}のイメージ">${a}</svg><figcaption>イメージ</figcaption></figure>`;
+  return `<figure class="st-fig"><img src="/assets/photo/${a}.jpg" width="596" height="335" alt="${esc(i.cat)}のイメージ" loading="lazy"><figcaption>イメージ（実際の現場・人物ではありません）</figcaption></figure>`;
 }
 const ST_CATS=["事件・取り締まり","芸能・有名人","トレンド","旅行・おでかけ","日本とベトナム","暮らし"];
 let stSel="all", stShow=8;
@@ -881,21 +867,28 @@ function renderDocs(){
 /* ============ 送信（相談・投稿・いいね） ============ */
 async function send(payload){
   if(!ENDPOINT || ENDPOINT.startsWith("__")) throw new Error("not_ready");
-  await fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+  // 受付窓口の返事（ok:true）を確認できたときだけ成功とする。確認できなければエラーにして利用者に知らせる
+  const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+  if(!r.ok) throw new Error("http_"+r.status);
+  const j=await r.json(); if(!j||j.ok!==true) throw new Error("rejected");
 }
 const okMail = v => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v||"");
 
 /* ============ 問い合わせ ============ */
 const form=$("#inq");
-function preset(v){ form.querySelectorAll('input[name=type]').forEach(c=>{ if(c.value===v) c.checked=true; }); }
+const regOnly = t => t.length===1 && t[0]==="会員登録（無料）";   // 会員登録だけなら相談内容は任意
+function syncMsg(){ const o=regOnly(new FormData(form).getAll("type")); $("#msgLabel").className=o?"":"req"; form.msg.required=!o; }
+function preset(v){ form.querySelectorAll('input[name=type]').forEach(c=>{ if(c.value===v) c.checked=true; }); syncMsg(); }
+form.addEventListener("change",syncMsg); form.addEventListener("reset",()=>setTimeout(syncMsg));
 form.addEventListener("submit", async e=>{
   e.preventDefault();
   const fd=new FormData(form); const d=Object.fromEntries(fd.entries()); d.type=fd.getAll("type");
   const msg=$("#formMsg"); msg.hidden=false;
   const bad=[]; if(!d.type.length) bad.push("ご相談の種類"); if(!d.name) bad.push("お名前");
-  if(!okMail(d.email)) bad.push("メールアドレス"); if(!d.msg) bad.push("ご相談内容"); if(!d.agree) bad.push("個人情報の取り扱いへの同意");
+  if(!okMail(d.email)) bad.push("メールアドレス"); if(!d.msg&&!regOnly(d.type)) bad.push("ご相談内容"); if(!d.agree) bad.push("個人情報の取り扱いへの同意");
   if(bad.length){ msg.textContent="入力をご確認ください："+bad.join("、"); return; }
   const btn=form.querySelector("button[type=submit]"); btn.disabled=true; msg.textContent="送信しています…";
+  if(!d.msg) d.msg="（会員登録のみ）";
   try{ await send({kind:"inquiry",...d,sentAt:new Date().toISOString()});
     msg.innerHTML="送信しました。担当者から <b>"+esc(d.email)+"</b> 宛てにメールでご連絡します。"; form.reset(); }
   catch(err){ msg.textContent = err.message==="not_ready" ? "受付窓口を準備中です。恐れ入りますが、公開までお待ちください。" : "送信できませんでした。通信状況をご確認のうえ、もう一度お試しください。"; }
