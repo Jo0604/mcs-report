@@ -72,6 +72,8 @@ section.block{margin-top:36px}
 .btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .btn.done{border-color:var(--ok);color:var(--ok);background:transparent}
 .copybar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:16px;padding:14px 16px;border-radius:8px;background:var(--gold-soft)}
+.ask p{margin:0;font-size:14px;flex:1 1 240px}
 .points{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:4px;padding:18px 20px}
 .points ol{margin:8px 0 0;padding-left:1.4em}
 .notice{margin-top:14px;padding:10px 14px;background:var(--gold-soft);border-radius:8px;font-size:13.5px}
@@ -429,6 +431,7 @@ footer.site{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);fo
         </div>
         <label><span class="req" id="msgLabel">ご相談内容</span><textarea name="msg" required placeholder="例：工業団地と日系企業2社の視察を2日間で。通訳と車両の手配もお願いしたい。"></textarea></label>
         <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="src" id="askRef" hidden></div>
         <div class="notice" style="margin-top:0">当社（合同会社MCS-JAPAN／NIKOMIX VIETNAM CO., LTD.）は法律事務所・会計事務所・税理士事務所ではなく、法律・税務・会計に関する助言は行っておりません。ご希望の場合は、提携する法律事務所・会計事務所等をご紹介します。</div>
         <label class="agree"><input type="checkbox" name="agree" required><span>いただいた情報は、このご相談へのご連絡と会員サービスのご案内にのみ使用し、第三者に提供しません。</span></label>
         <div class="copybar" style="margin-top:0"><button class="btn primary" type="submit">送信する</button></div>
@@ -734,6 +737,14 @@ function drawNumbers(){
 
 /* ============ 数字で深掘り（毎日） ============ */
 const digCharts={};
+/* 記事末尾の相談ボタン：内容に合う相談の種類を選んだ状態でフォームを開き、読んだ記事名も一緒に届ける */
+const ASK={
+  estate:["物件（住まい・オフィス）","ハノイの住まい・オフィス探しは、現地の担当者がお手伝いします。","物件について相談する"],
+  visit:["視察・アテンド","数字だけでは分からない現地の様子を、視察でご案内します。","現地視察について相談する"],
+  entry:["進出・会社設立","自社への影響やベトナム進出の進め方は、ハノイ在住の編集部にご相談ください。","進出について相談する"]
+};
+function askKind(tag){ return /不動産|都市/.test(tag)?"estate":/観光|航空|医療|健康|教育|交通|環境|農業/.test(tag)?"visit":"entry"; }
+function askBox(kind,ref){ const [t,lead,label]=ASK[kind]; return `<div class="ask"><p>${lead}</p><a class="btn primary" href="#contact" data-ask="${esc(t)}" data-ref="${esc(ref)}">${label}</a></div>`; }
 function renderDigs(){
   const el=$("#digs");
   if(!DIGS.length){ el.innerHTML=`<div class="notice">第1回を準備中です。</div>`; return; }
@@ -748,6 +759,7 @@ function renderDigs(){
         ${d.counter?`<p><b>反対の見方：</b>${esc(d.counter)}</p>`:""}${d.impact?`<p><b>日本企業・駐在員への示唆：</b>${esc(d.impact)}</p>`:""}</div>
       <ol class="src" style="padding-left:1.4em;margin:0">${(d.sources||[]).map(s=>`<li>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a>`:esc(s.t)}（${esc(s.d||"")}）</li>`).join("")}</ol>
       <div class="copybar" style="margin-top:0"><button class="btn" type="button" data-dcopy="${esc(d.id)}">この記事をコピー（出典付き）</button></div>
+      ${askBox(askKind(d.tag||""),"数字で深掘り "+d.date+"「"+d.title+"」")}
     </div></details>`).join("") + (DIGS.length>60?`<p class="src">過去の記事は直近60本を表示しています。</p>`:"");
   const draw=det=>{ const d=DIGS.find(x=>x.id===det.dataset.id); if(!d||!d.compare||digCharts[d.id]||!window.Chart) return;
     const c=d.compare, cv=document.getElementById("dc-"+d.id); if(!cv) return;
@@ -771,7 +783,7 @@ function renderNews(){
   el.innerHTML = NEWS.slice(0,newsShow).map(n=>{ const items=n.items.filter(i=>pestSel==="all"||i.p===pestSel); if(!items.length) return "";
     return `<article class="card pest-day"><div class="bhead" style="border:none;padding:0"><h3>${esc(n.date)}</h3><button class="btn" type="button" data-ncopy2="${esc(n.id)}">この日をコピー</button></div>
       ${items.map(i=>`<div class="pi"><span class="pl ${esc(i.p)}" title="${esc(PEST[i.p]||"")}">${esc(i.p)}</span><div><b>${esc(i.title)}</b><p>${esc(i.summary)}</p>${i.impact?`<div class="imp">日本企業・駐在員への意味：${esc(i.impact)}</div>`:""}
-        <div class="src" style="margin-top:4px">出典：${i.src&&i.src.url?`<a href="${esc(i.src.url)}" target="_blank" rel="noopener">${esc(i.src.t)}</a>`:esc(i.src?i.src.t:"")}（${esc(i.src?i.src.d:"")}）</div></div></div>`).join("")}</article>`; }).join("")
+        <div class="src" style="margin-top:4px">出典：${i.src&&i.src.url?`<a href="${esc(i.src.url)}" target="_blank" rel="noopener">${esc(i.src.t)}</a>`:esc(i.src?i.src.t:"")}（${esc(i.src?i.src.d:"")}）</div></div></div>`).join("")}${askBox("entry","デイリーニュース "+n.date)}</article>`; }).join("")
     + (NEWS.length>newsShow?`<div class="copybar"><button class="btn" type="button" id="moreNews">さらに過去を表示</button></div>`:"");
   const m=$("#moreNews"); if(m) m.addEventListener("click",()=>{ newsShow+=14; renderNews(); });
   el.querySelectorAll("[data-ncopy2]").forEach(b=>b.addEventListener("click",()=>{ const n=NEWS.find(x=>x.id===b.dataset.ncopy2);
@@ -798,7 +810,7 @@ function renderStreet(){
   el.innerHTML = STREET.slice(0,stShow).map(n=>{ const items=n.items.filter(i=>stSel==="all"||i.cat===stSel); if(!items.length) return "";
     return `<article class="card pest-day"><div class="bhead" style="border:none;padding:0"><h3>${esc(n.date)}</h3><button class="btn" type="button" data-stcopy="${esc(n.id)}">この日をコピー</button></div>
       ${items.map(i=>`<div class="st-item">${stFig(i)}<div><span class="st-cat">${esc(i.cat)}</span><br><b>${esc(i.title)}</b><p>${esc(i.body)}</p>${i.point?`<div class="imp">駐在員・出張者のチェックポイント：${esc(i.point)}</div>`:""}
-        <div class="src" style="margin-top:4px">出典：${i.src&&i.src.url?`<a href="${esc(i.src.url)}" target="_blank" rel="noopener">${esc(i.src.t)}</a>`:esc(i.src?i.src.t:"")}（${esc(i.src?i.src.d:"")}）</div></div></div>`).join("")}</article>`; }).join("")
+        <div class="src" style="margin-top:4px">出典：${i.src&&i.src.url?`<a href="${esc(i.src.url)}" target="_blank" rel="noopener">${esc(i.src.t)}</a>`:esc(i.src?i.src.t:"")}（${esc(i.src?i.src.d:"")}）</div></div></div>`).join("")}${askBox("visit","三面記事 "+n.date)}</article>`; }).join("")
     + (STREET.length>stShow?`<div class="copybar"><button class="btn" type="button" id="moreStreet">さらに過去を表示</button></div>`:"");
   const m=$("#moreStreet"); if(m) m.addEventListener("click",()=>{ stShow+=8; renderStreet(); });
   el.querySelectorAll("[data-stcopy]").forEach(b=>b.addEventListener("click",()=>{ const n=STREET.find(x=>x.id===b.dataset.stcopy);
@@ -842,6 +854,7 @@ function renderIssue(id){
   if(is.field && is.field.length) h += `<section class="block"><div class="bhead"><h2 class="sec">この号の現地探訪</h2></div><p class="lead">現地レポートは<a href="#explore">現地探訪</a>で公開しています。</p></section>`;
   if(isMember) h += `<section class="block"><div class="bhead"><h2 class="sec">出典</h2><div class="copybar" style="margin:0"><button class="btn" data-act="srcs" type="button">出典一覧をコピー</button></div></div>
         <ol class="src" style="padding-left:1.4em">${is.sources.map(s=>`<li>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a>`:esc(s.t)}（${esc(s.d)}）</li>`).join("")}</ol></section>`;
+  h += askBox("entry","月次レポート "+is.label);
   const m=$("#issue"); m.innerHTML=h;
   const secText = s => [ "■"+s.h, s.lead||"", s.table?tableText(s.table):"", (s.bullets||[]).map(b=>"・"+b).join("\n") ].filter(Boolean).join("\n");
   const srcText = () => "出典：\n"+is.sources.map((s,i)=>`${i+1}. ${s.t}（${s.d}）${s.url?" "+s.url:""}`).join("\n");
@@ -879,6 +892,10 @@ const form=$("#inq");
 const regOnly = t => t.length===1 && t[0]==="会員登録（無料）";   // 会員登録だけなら相談内容は任意
 function syncMsg(){ const o=regOnly(new FormData(form).getAll("type")); $("#msgLabel").className=o?"":"req"; form.msg.required=!o; }
 function preset(v){ form.querySelectorAll('input[name=type]').forEach(c=>{ if(c.value===v) c.checked=true; }); syncMsg(); }
+let askRef="";
+function setRef(v){ askRef=v||""; const el=$("#askRef"); el.hidden=!askRef; el.textContent=askRef?"ご覧の記事も一緒に送ります："+askRef:""; }
+document.addEventListener("click",e=>{ const a=e.target.closest("[data-ask]"); if(a){ form.querySelectorAll('input[name=type]').forEach(c=>{ c.checked=false; }); preset(a.dataset.ask); setRef(a.dataset.ref); setTimeout(()=>window.scrollTo(0,0)); return; }
+  if(e.target.closest('a[href^="#contact"]')) setRef(""); });
 form.addEventListener("change",syncMsg); form.addEventListener("reset",()=>setTimeout(syncMsg));
 form.addEventListener("submit", async e=>{
   e.preventDefault();
@@ -889,8 +906,9 @@ form.addEventListener("submit", async e=>{
   if(bad.length){ msg.textContent="入力をご確認ください："+bad.join("、"); return; }
   const btn=form.querySelector("button[type=submit]"); btn.disabled=true; msg.textContent="送信しています…";
   if(!d.msg) d.msg="（会員登録のみ）";
+  if(askRef) d.msg="［参考記事］"+askRef+"\n"+d.msg;
   try{ await send({kind:"inquiry",...d,sentAt:new Date().toISOString()});
-    msg.innerHTML="送信しました。担当者から <b>"+esc(d.email)+"</b> 宛てにメールでご連絡します。"; form.reset(); }
+    msg.innerHTML="送信しました。担当者から <b>"+esc(d.email)+"</b> 宛てにメールでご連絡します。"; form.reset(); setRef(""); }
   catch(err){ msg.textContent = err.message==="not_ready" ? "受付窓口を準備中です。恐れ入りますが、公開までお待ちください。" : "送信できませんでした。通信状況をご確認のうえ、もう一度お試しください。"; }
   finally{ btn.disabled=false; }
 });
