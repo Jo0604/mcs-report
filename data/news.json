@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "items": [
+   {
+    "p": "P",
+    "title": "VAT2％減税が年末で終了、1月1日から多くの品目が10％に",
+    "summary": "国会決議204/2025/QH15に基づく付加価値税（VAT）の10％→8％への引き下げが2026年12月31日で期限を迎える。財務省は、8％が適用されている品目・サービスは2027年1月1日から付加価値税法どおり10％に戻ると説明した。通信、金融・銀行・証券・保険、不動産、金属製品などはもともと減税の対象外。",
+    "impact": "仕入れ・販売価格、見積書や契約の税込金額、請求書（電子インボイス）の税率設定を1月1日分から切り替える必要がある。石油製品の扱いは別の決議案で調整中と報じられており、最終的な文書を確認したい。",
+    "src": {
+     "t": "VnExpress「Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027」",
+     "url": "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html",
+     "d": "2026-12-25"
+    }
+   },
+   {
+    "p": "P",
+    "title": "中古の携帯電話・PCなどの輸入禁止、1月1日から適用",
+    "summary": "科学技術省の通達63/2026/TT-BKHCN（10月27日署名）により、2027年1月1日から輸入禁止となる中古デジタル製品のリストが適用される。対象は電話機（HS8517）、自動データ処理機械（HS8471）、プリンター・複写機（HS8443）、モニター・プロジェクター（HS8528）など。リスト品目の中古部品・付属品・電子部品、リファービッシュ品も含まれる。",
+    "impact": "中古のPC・通信機器・事務機を本社やグループ会社から移設・輸入する計画がある企業は、自社品目のHSコードが対象か、1月1日より前に取得した許可の扱いを、通達本文と通関業者で確認したい。",
+    "src": {
+     "t": "LuatVietnam「List of used digital technology products prohibited from importation effective January 1, 2027」",
+     "url": "https://luatvietnam.vn/legal-updates/list-of-used-digital-technology-products-prohibited-from-importation-effective-january-1-2027-892-114756-article.html",
+     "d": "2026-12-27"
+    }
+   },
+   {
+    "p": "E",
+    "title": "ホーチミン国際金融センター、初の銀行2行に営業許可",
+    "summary": "ベトナム国際金融センター・ホーチミン市（VIFC-HCMC）は12月27日、テクコムバンク系のTechcombank Internationalと、MB系のMB Globalに設立・営業許可を交付した。MB Globalは国際決済、貿易金融、資金調達の仲介などを扱い、2027年3月の営業開始を見込む。同日、両行は海外銀行とそれぞれ最大1億ドル規模の資金調達に関する覚書を結んだと報じられた。",
+    "impact": "国際金融センター内の銀行が越境決済や貿易金融、インフラ向け資金調達の新たな窓口になる可能性がある。進出企業や投資家は、センター内で利用できるサービスの範囲や為替・資本取引の扱いに関する細則の公表に注目したい。",
+    "src": {
+     "t": "VnExpress「Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính」",
+     "url": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
+     "d": "2026-12-27"
+    }
+   },
+   {
+    "p": "S",
+    "title": "ハノイ、2027年の祝日など23日間はバス・メトロ無料",
+    "summary": "ハノイ市人民委員会は、2027年の祝日期間など計23日間、補助金付き路線バスの全路線と都市鉄道2路線（2A号線カットリン〜ハドン、3.1号線ニョン〜ハノイ駅の高架区間）の運賃を無料にすると決めた。対象は元日の1月1〜3日、旧正月の2月4〜10日、フン王記念日の4月16〜18日、4月30日〜5月3日、7月27日、国慶節の9月2〜5日、11月24日。",
+    "impact": "駐在員や家族の祝日の移動手段として使いやすくなる。無料期間は混雑する可能性があり、旧正月期間（2月4〜10日）の運行ダイヤは事前に確認したい。",
+    "src": {
+     "t": "Thời báo Tài chính Việt Nam「Hà Nội miễn tiền vé xe buýt và đường sắt đô thị trong dịp nghỉ lễ, tết năm 2027」",
+     "url": "https://thoibaotaichinhvietnam.vn/ha-noi-mien-tien-ve-xe-buyt-va-duong-sat-do-thi-trong-dip-nghi-le-tet-nam-2027-209087.html",
+     "d": "2026-12-25"
+    }
+   },
+   {
+    "p": "T",
+    "title": "ランソン省のナズオンII火力発電所（110MW）が系統連系",
+    "summary": "ベトナム石炭鉱産グループ（TKV）系のナズオンII火力発電所（ランソン省、設計出力110MW、投資額約4兆1,000億ドン）が12月26日、国家電力系統への連系を発表した。発電機は12月2日夜に初めて系統に同期して発電したという。",
+    "impact": "北部では乾季の電力需給が課題とされており、北部の供給力の追加は工業団地の電力安定に寄与する可能性がある。商業運転の開始時期に注目したい。",
+    "src": {
+     "t": "VnExpress「Dấu ấn của CC1 khi Na Dương II hòa lưới điện quốc gia」",
+     "url": "https://vnexpress.net/dau-an-cua-cc1-khi-na-duong-ii-hoa-luoi-dien-quoc-gia-5160724.html",
+     "d": "2026-12-27"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-25",
   "date": "2026-12-25",
   "items": [
