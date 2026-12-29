@@ -1,5 +1,66 @@
 [
  {
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "items": [
+   {
+    "cat": "事件・取り締まり",
+    "title": "ホーチミンの大規模薬物摘発、約700人が起訴される",
+    "body": "ホーチミン市の警察は2026年12月21日、大規模な薬物事件の状況を発表した。1,000人以上が処理され、うち約700人が起訴されたと報じられた（数字は1媒体の報道のため要確認）。学生を含む若者が多いとされ、警察は「大麻や薬物入りの電子タバコは無害」という言い分に警戒を呼びかけた。",
+    "point": "『無害』『ちょっとだけ』という誘いは、起訴や重い処罰につながりうる。大きなニュースになっている今は、同行者や現地の知人にも改めて伝えておくと安心。",
+    "src": {
+     "t": "The Star「Nearly 700 prosecuted in major Ho Chi Minh City drug crackdown」",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/nearly-700-prosecuted-in-major-ho-chi-minh-city-drug-crackdown",
+     "d": "2026-12-22"
+    }
+   },
+   {
+    "cat": "事件・取り締まり",
+    "title": "借金トラブルで監禁・強盗、ダナン空港で中国籍3人逮捕",
+    "body": "ダナン市の警察によると、貸し金をめぐるトラブルから、同じ中国籍の男性を車内に一晩監禁し、現金や携帯電話などを奪ったとして、中国籍の男3人が逮捕された。被害者は翌朝に逃げ出して通報し、3人は中国へ向かう便を待つ空港で拘束された。強盗と不法拘束の罪で捜査が進められている。",
+    "point": "金銭の貸し借りのトラブルは当事者だけで解決しようとせず、早い段階で会社や相談窓口に相談するのが基本。",
+    "src": {
+     "t": "The Star「Three Chinese nationals arrested at Vietnam airport over robbery in debt dispute」",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/three-chinese-nationals-arrested-at-vietnam-airport-over-robbery-in-debt-dispute",
+     "d": "2026-12-20"
+    }
+   },
+   {
+    "cat": "旅行・おでかけ",
+    "title": "ダナンの年越しフェス、12月30日から1月3日まで",
+    "body": "ダナン市は『New Year Festival 2027』を12月30日〜1月3日に開催する。ハン川沿いの夜間ランやカウントダウンなどが予定され、ドラゴン橋の東岸には約20メートルのクリスマスツリーが飾られている。2026年のダナンの宿泊施設の利用者は約1,980万人で前年比24%増と報じられた（要確認）。",
+    "point": "年末年始はダナンの中心部やビーチ沿いが混みやすい。滞在が重なるなら、移動と宿は早めに押さえておくと安心。",
+    "src": {
+     "t": "VietNamNet「Da Nang bustles with festive atmosphere as New Year 2027 approaches」",
+     "url": "https://vietnamnet.vn/en/da-nang-bustles-with-festive-atmosphere-as-new-year-2027-approaches-2588007.html",
+     "d": "2026-12-23"
+    }
+   },
+   {
+    "cat": "暮らし",
+    "title": "ハノイの大気、29日は多くの観測点で「悪い」水準",
+    "body": "ハノイ市環境保護局のデータでは、市内10か所の自動観測局でAQIは110〜152だった。ミンカイ地点は152で「非常に悪い」とされ、ほかの多くの地点は「悪い」水準という（数値は1媒体の報道のため要確認）。記事では、外出時のPM2.5対応マスクや、子どもや高齢者、呼吸器に持病のある人の屋外活動を控えることが勧められている。",
+    "point": "屋外の移動が多い日は、マスクと室内の空気環境を意識したい。子ども連れの方は屋外での活動時間を控えめに。",
+    "src": {
+     "t": "Hanoi Times「Hanoi's air quality on December 29 mostly at bad levels」",
+     "url": "https://hanoitimes.vn/hanois-air-quality-on-december-29-mostly-at-bad-levels.577441.html",
+     "d": "2026-12-29"
+    }
+   },
+   {
+    "cat": "芸能・有名人",
+    "title": "2026年のベトナム映画興収、12月中旬で約3.5兆ドン",
+    "body": "興行データを集計するBox Office Vietnamによると、2026年に公開されたベトナム映画48本の興行収入は12月中旬時点で約3兆5,520億ドン（約1億3,660万ドル）。最も稼いだ『The Journey of Heroes』は約4,960億ドンとされる（数字は概算のため要確認）。",
+    "point": "雑談の入口には『ベトナム映画が国内で伸びている』という大枠で十分。作品名や数字は記事で確かめてから話すと安心。",
+    "src": {
+     "t": "VietNamNet「Vietnam's 2026 box office record: releases, blockbuster hits and costly flops」",
+     "url": "https://vietnamnet.vn/en/vietnam-s-2026-box-office-record-releases-blockbuster-hits-and-costly-flops-2586797.html",
+     "d": "2026-12-20"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-22",
   "date": "2026-12-22",
   "items": [
