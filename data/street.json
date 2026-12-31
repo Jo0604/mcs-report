@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "items": [
+   {
+    "cat": "事件・取り締まり",
+    "title": "「宅配業者」を装った詐欺で28人逮捕、被害は全国に",
+    "body": "ソンラ省警察は、宅配業者を装って住民に電話をかけ、銀行口座の手続きを誘導して預金を奪ったとして28人を逮捕したと発表した。被害者は数千人規模とされ、損害は数百億ドン規模とみられる（要確認）。押収品は現金約67億ドン、携帯電話107台など（要確認）。",
+    "point": "再配達の連絡や「確認のために銀行の手続きを」という電話には応じず、まず会社や家族に確認を。現地で通販や配送サービスを使う駐在員は特に注意。",
+    "src": {
+     "t": "CafeF「Công an khám xét nơi ở của 28 đối tượng tại Hà Nội và Sơn La」（ソンラ省警察の発表）",
+     "url": "https://cafef.vn/cong-an-kham-xet-noi-o-cua-28-doi-tuong-tai-ha-noi-va-son-la-thu-giu-hon-67-ty-dong-107-dien-thoai-188261225110752367.chn",
+     "d": "2026-12-25"
+    }
+   },
+   {
+    "cat": "芸能・有名人",
+    "title": "数万人が集まった年末音楽祭「Say Hi 2027」ホーチミン",
+    "body": "12月26日夜、ホーチミン市トゥーティエム地区の会場で大型音楽イベント「Say Hi 2027」が開かれ、数万人が集まった。ベトナムの歌手27人が出演し、花火は8回打ち上げられた。俳優・歌手のタイン・ロック（Thành Lộc）やフオン・ミー・チー（Phương Mỹ Chi）らも舞台に立った。",
+    "point": "年末の大型公演はベトナムの若者の話題の中心。現地スタッフとの雑談のネタにすると盛り上がる。",
+    "src": {
+     "t": "Tiền Phong「Hàng chục nghìn người phủ kín Thủ Thiêm xem 8 đợt pháo hoa và 27 nghệ sĩ」",
+     "url": "https://tienphong.vn/hang-chuc-nghin-nguoi-phu-kin-thu-thiem-xem-8-dot-phao-hoa-va-27-nghe-si-post1906737.tpo",
+     "d": "2026-12-27"
+    }
+   },
+   {
+    "cat": "旅行・おでかけ",
+    "title": "フーコック島、元日0時に300機のドローン花火ショー",
+    "body": "フーコック島のサンセットタウンで、2027年1月1日の0時から15分間の花火ショーが行われる。ドローン300機による空中カウントダウンに加え、約4,000発の花火を海上と空中で打ち上げる。",
+    "point": "年越しを島で過ごす場合、会場周辺は混雑が予想されるので、ホテルの場所と帰りの移動手段を事前に確認しておくと安心（交通規制の情報は元記事にはないため要確認）。",
+    "src": {
+     "t": "Vietnam+（VNA）「Giant fireworks to soar as high as Eiffel Tower over Phu Quoc's Sunset Town on December 31」",
+     "url": "https://en.vietnamplus.vn/giant-fireworks-to-soar-as-high-as-eiffel-tower-over-phu-quocs-sunset-town-on-december-31-post357943.vnp",
+     "d": "2026-12-28"
+    }
+   },
+   {
+    "cat": "日本とベトナム",
+    "title": "ホーチミン〜成田の直行便、片道2.8万円から販売",
+    "body": "Sun PhuQuoc Airways がホーチミン〜成田の直行便の販売を開始した。片道運賃は28,840円から。2027年初めの就航を計画しているとされ、11月の報道でも同じ時期が伝えられていた。",
+    "point": "成田経由の選択肢が増えると、日本からの出張や駐在の往来が楽になる。価格・便数・就航日は販売ページで必ず確認（航空会社の発表に基づく情報）。",
+    "src": {
+     "t": "Asia News Network（Sun PhuQuoc Airways の発表）「Sun PhuQuoc Airways opens ticket sales for direct Narita–Ho Chi Minh City flights」",
+     "url": "https://asianews.network/sun-phuquoc-airways-opens-ticket-sales-for-direct-narita-ho-chi-minh-city-flights-with-fares-starting-from-jpy-28840-one-way",
+     "d": "2026-12-19"
+    }
+   },
+   {
+    "cat": "暮らし",
+    "title": "1月1日から新法6本、新設の中小企業は法人税3年免除",
+    "body": "2027年1月1日から、新しい法律や改正法6本が施行される。中小企業（SME）は登録から3年間、法人所得税が免除される。法人税・個人所得税・土地税の改正や、新しい国家予算法も含まれる。",
+    "point": "現地法人の税務・会計の担当者は、1月以降の変更点を早めに確認しておくと安心。個別の扱いは現地の会計事務所・税理士に相談を。",
+    "src": {
+     "t": "Vietnam+（VNA）「Six laws to take effect on January 1, 2027」",
+     "url": "https://en.vietnamplus.vn/six-laws-to-take-effect-on-january-1-2027-post357740.vnp",
+     "d": "2026-12-23"
+    }
+   },
+   {
+    "cat": "トレンド",
+    "title": "2026年のSNS流行、映画のセリフ再現やAI写真が人気",
+    "body": "映画『Thỏ ơi!!』の掛け合いを真似た短い寸劇「Chị Bờ Vai」が、テト（旧正月）の頃からSNSで広がった。AIで作る逆光風のポートレートや、顔と動物を組み合わせた「動物そっくり」画像も流行した。流行の寿命は短いとされる。",
+    "point": "AIアプリに顔写真をアップする前に、各サービスのプライバシー規約を確認しておきたい。職場や取引先との雑談のネタにもなる。",
+    "src": {
+     "t": "Tiền Phong「Trend tìm con thú giống mình 'chốt hạ' top trào lưu hot nhất mạng xã hội 2026」",
+     "url": "https://tienphong.vn/trend-tim-con-thu-giong-minh-chot-ha-top-trao-luu-hot-nhat-mang-xa-hoi-2026-post1905478.tpo",
+     "d": "2026-12-24"
+    }
+   }
+  ]
+ },
+ {
   "id": "2026-12-29",
   "date": "2026-12-29",
   "items": [
